@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: "yekan";
+    src: url("../font/Yekan.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+@theme {
+    --font-yekan: "yekan", sans-serif;
+}
+
+.header-top {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.header-top::-webkit-scrollbar {
+    display: none;
+}

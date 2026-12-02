@@ -1,0 +1,531 @@
+{
+    "data": {
+        "container_id": 7,
+        "title": "Homepage - All",
+        "description": "هوم‌پیج اصلی",
+        "widgets": [
+            {
+                "id": 6,
+                "type": "dkms_banner",
+                "utm": "banner_slider_homepage_tab_all",
+                "data": {
+                    "has_background_color": false,
+                    "items": [
+                        {
+                            "id": 214599,
+                            "image": {
+                                "url": "https://dkstatics-public.digikala.com/digikala-adservice-banners/23037f84e367370d058a5aea4f025a8505208715_1795596496.jpg?x-oss-process=image/quality,q_95"
+                            },
+                            "title": "پارتنرشیپ-hpv",
+                            "url": {
+                                "url": "https://dgka.me/gurdisun/?\u0026promo_name=%D9%BE%D8%A7%D8%B1%D8%AA%D9%86%D8%B1%D8%B4%DB%8C%D9%BE-hpv\u0026promo_position=home_slider_new_v2\u0026promo_creative=214599\u0026bCode=214599"
+                            }
+                        },
+                        {
+                            "id": 214046,
+                            "image": {
+                                "url": "https://dkstatics-public.digikala.com/digikala-adservice-banners/3c28387a9d2c64da430c73bff485106fcac6972b_1796194840.jpg?x-oss-process=image/quality,q_95"
+                            },
+                            "title": "طلا رو با تخفیفش بخر",
+                            "url": {
+                                "url": "https://www.digikala.com/landing/gold-takhfif20/?\u0026promo_name=%D8%B7%D9%84%D8%A7+%D8%B1%D9%88+%D8%A8%D8%A7+%D8%AA%D8%AE%D9%81%DB%8C%D9%81%D8%B4+%D8%A8%D8%AE%D8%B1\u0026promo_position=home_slider_new_v2\u0026promo_creative=214046\u0026bCode=214046"
+                            }
+                        },
+                        {
+                            "id": 215567,
+                            "image": {
+                                "url": "https://dkstatics-public.digikala.com/digikala-adservice-banners/11bdf604d81143e439328e69a21427394fc051af_1796138359.jpg?x-oss-process=image/quality,q_95"
+                            },
+                            "title": "ابزار حرفه‌ای‌ها",
+                            "url": {
+                                "url": "https://www.digikala.com/landing/original-tools/?\u0026promo_name=%D8%A7%D8%A8%D8%B2%D8%A7%D8%B1+%D8%AD%D8%B1%D9%81%D9%87%E2%80%8C%D8%A7%DB%8C%E2%80%8C%D9%87%D8%A7\u0026promo_position=home_slider_new_v2\u0026promo_creative=215567\u0026bCode=215567"
+                            }
+                        },
+                        {
+                            "id": 215349,
+                            "image": {
+                                "url": "https://dkstatics-public.digikala.com/digikala-adservice-banners/53cd46df4b7394f997de1c9bbae684aaf671e3c1_1796129412.jpg?x-oss-process=image/quality,q_95"
+                            },
+                            "title": "پارتنرشیپ-کسری",
+                            "url": {
+                                "url": "https://www.digikala.com/landing/kasraproducts/?utm_source=Digi\u0026utm_medium=digikala\u0026utm_campaign=kasra\u0026promo_name=%D9%BE%D8%A7%D8%B1%D8%AA%D9%86%D8%B1%D8%B4%DB%8C%D9%BE-%DA%A9%D8%B3%D8%B1%DB%8C\u0026promo_position=home_slider_new_v2\u0026promo_creative=211441\u0026bCode=215349"
+                            }
+                        },
+                        {
+                            "id": 215552,
+                            "image": {
+                                "url": "https://dkstatics-public.digikala.com/digikala-adservice-banners/41552b6815247042578648c77af73ef457a59a85_1796124746.jpg?x-oss-process=image/quality,q_95"
+                            },
+                            "title": "تخفیف ساعت",
+                            "url": {
+                                "url": "https://www.digikala.com/landing/watches/?\u0026promo_name=%D8%AA%D8%AE%D9%81%DB%8C%D9%81+%D8%B3%D8%A7%D8%B9%D8%AA\u0026promo_position=home_slider_new_v2\u0026promo_creative=215552\u0026bCode=215552"
+                            }
+                        },
+                        {
+                            "id": 215571,
+                            "image": {
+                                "url": "https://dkstatics-public.digikala.com/digikala-adservice-banners/f009bdbfbdfc2e3c01873bd5ea4d6610578b0d9c_1796191682.jpg?x-oss-process=image/quality,q_95"
+                            },
+                            "title": "چک لیست پاییز",
+                            "url": {
+                                "url": "https://www.digikala.com/landing/fall-he/?\u0026promo_name=%DA%86%DA%A9+%D9%84%DB%8C%D8%B3%D8%AA+%D9%BE%D8%A7%DB%8C%DB%8C%D8%B2\u0026promo_position=home_slider_new_v2\u0026promo_creative=215571\u0026bCode=215571"
+                            }
+                        },
+                        {
+                            "id": 215351,
+                            "image": {
+                                "url": "https://dkstatics-public.digikala.com/digikala-adservice-banners/d8ddf87ae6c93d251a3fa9ee27020b3a436d2f29_1795856424.jpg?x-oss-process=image/quality,q_95"
+                            },
+                            "title": "پارتنرشیپ-آوندفر",
+                            "url": {
+                                "url": "https://www.digikala.com/landing/avandfar05/?\u0026promo_name=%D9%BE%D8%A7%D8%B1%D8%AA%D9%86%D8%B1%D8%B4%DB%8C%D9%BE-%D8%A2%D9%88%D9%86%D8%AF%D9%81%D8%B1\u0026promo_position=home_slider_new_v2\u0026promo_creative=215093\u0026bCode=215351"
+                            }
+                        },
+                        {
+                            "id": 215569,
+                            "image": {
+                                "url": "https://dkstatics-public.digikala.com/digikala-adservice-banners/8d638b2c3827a1d46ab4856a9e02bc1f3c41661a_1796191539.jpg?x-oss-process=image/quality,q_95"
+                            },
+                            "title": "پارتنرشیپ-دوو",
+                            "url": {
+                                "url": "https://www.digikala.com/landing/daewoo05/?\u0026promo_name=%D9%BE%D8%A7%D8%B1%D8%AA%D9%86%D8%B1%D8%B4%DB%8C%D9%BE-%D8%AF%D9%88%D9%88\u0026promo_position=home_slider_new_v2\u0026promo_creative=214549\u0026bCode=215569"
+                            }
+                        },
+                        {
+                            "id": 215085,
+                            "image": {
+                                "url": "https://dkstatics-public.digikala.com/digikala-adservice-banners/e2f4b9b6ef00b567b75d1c14624611ba4ad98571_1796129526.jpg?x-oss-process=image/quality,q_95"
+                            },
+                            "title": "پارتنرشیپ-پت",
+                            "url": {
+                                "url": "https://www.digikala.com/landing/pet-brand-collab/?\u0026promo_name=%D9%BE%D8%A7%D8%B1%D8%AA%D9%86%D8%B1%D8%B4%DB%8C%D9%BE-%D9%BE%D8%AA\u0026promo_position=home_top_second\u0026promo_creative=211729\u0026bCode=215085"
+                            }
+                        },
+                        {
+                            "id": 215355,
+                            "image": {
+                                "url": "https://dkstatics-public.digikala.com/digikala-adservice-banners/d4bbfbeae524ae7a476fb8aad62e0594599ea89c_1795857039.jpg?x-oss-process=image/quality,q_95"
+                            },
+                            "title": "پارتنرشیپ-مولتی کافه",
+                            "url": {
+                                "url": "https://www.digikala.com/product-list/plp_471187901/?\u0026promo_name=%D9%BE%D8%A7%D8%B1%D8%AA%D9%86%D8%B1%D8%B4%DB%8C%D9%BE-%D9%85%D9%88%D9%84%D8%AA%DB%8C+%DA%A9%D8%A7%D9%81%D9%87\u0026promo_position=home_slider_new_v2\u0026promo_creative=215081\u0026bCode=215355"
+                            }
+                        },
+                        {
+                            "id": 214597,
+                            "image": {
+                                "url": "https://dkstatics-public.digikala.com/digikala-adservice-banners/54bc4f52c2a224b04e1771ffd488ae9810ab27d2_1794983579.jpg?x-oss-process=image/quality,q_95"
+                            },
+                            "title": "با ریجن‌های مختلف",
+                            "url": {
+                                "url": "https://www.digikala.com/search/category-gift-card/?\u0026promo_name=%D8%A8%D8%A7+%D8%B1%DB%8C%D8%AC%D9%86%E2%80%8C%D9%87%D8%A7%DB%8C+%D9%85%D8%AE%D8%AA%D9%84%D9%81\u0026promo_position=home_slider_new_v2\u0026promo_creative=214597\u0026bCode=214597"
+                            }
+                        },
+                        {
+                            "id": 215353,
+                            "image": {
+                                "url": "https://dkstatics-public.digikala.com/digikala-adservice-banners/c71d6275e15141e32ee353ab45b1f4a9ef490b50_1796133126.jpg?x-oss-process=image/quality,q_95"
+                            },
+                            "title": "پارتنرشیپ-بهار الماس",
+                            "url": {
+                                "url": "https://www.digikala.com/landing/baharalmas05/?\u0026promo_name=%D9%BE%D8%A7%D8%B1%D8%AA%D9%86%D8%B1%D8%B4%DB%8C%D9%BE-%D8%A8%D9%87%D8%A7%D8%B1+%D8%A7%D9%84%D9%85%D8%A7%D8%B3\u0026promo_position=home_slider_new_v2\u0026promo_creative=215353\u0026bCode=215353"
+                            }
+                        },
+                        {
+                            "id": 205708,
+                            "image": {
+                                "url": "https://dkstatics-public.digikala.com/digikala-adservice-banners/b8a490b424d6c2b9fdbff100b0563b28623f0af1_1769930105.jpg?x-oss-process=image/quality,q_95"
+                            },
+                            "title": "لپ تاپ مناسبتو پیدا کن",
+                            "url": {
+                                "url": "https://www.digikala.com/landing/laptop-tablet/?\u0026promo_name=%D9%84%D9%BE+%D8%AA%D8%A7%D9%BE+%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%AA%D9%88+%D9%BE%DB%8C%D8%AF%D8%A7+%DA%A9%D9%86\u0026promo_position=home_slider_new_v2\u0026promo_creative=205708\u0026bCode=205708"
+                            }
+                        }
+                    ],
+                    "show_type": "slider"
+                }
+            },
+            {
+                "id": 8,
+                "type": "circle_badge",
+                "utm": "circle_badge_homepage_tab_all",
+                "data": {
+                    "items": [
+                        {
+                            "id": 661,
+                            "image": {
+                                "url": "https://dkstatics-public.digikala.com/digikala-bellatrix/d2c00d299b5a47f6b522f235e3fca23f41d63499_1796132861.png?x-oss-process=image/resize,m_lfit,h_160,w_160/quality,q_80"
+                            },
+                            "is_digikala_service": true,
+                            "title": "دیجی‌استایل",
+                            "url": {
+                                "page": "",
+                                "params": [],
+                                "queries": [],
+                                "url": "https://www.digikala.com/superapp/dkstyle/"
+                            }
+                        },
+                        {
+                            "id": 642,
+                            "image": {
+                                "url": "https://dkstatics-public.digikala.com/digikala-bellatrix/8e318b61463c80639c4d6ef3020311cef8630c84_1795536510.png?x-oss-process=image/resize,m_lfit,h_160,w_160/quality,q_80"
+                            },
+                            "is_digikala_service": false,
+                            "title": "تحویل ۳ ساعته",
+                            "url": {
+                                "page": "",
+                                "params": [],
+                                "queries": [],
+                                "url": "https://www.digikala.com/nearby-store/"
+                            }
+                        },
+                        {
+                            "id": 597,
+                            "image": {
+                                "url": "https://dkstatics-public.digikala.com/digikala-bellatrix/d4a6781389012df550da96d11faa35a558a16ff9_1775996740.png?x-oss-process=image/resize,m_lfit,h_160,w_160/quality,q_80"
+                            },
+                            "is_digikala_service": false,
+                            "title": "تخفیف طلا",
+                            "url": {
+                                "page": "",
+                                "params": [],
+                                "queries": [],
+                                "url": "https://www.digikala.com/product-list/plp_479193678/?sort=7"
+                            }
+                        },
+                        {
+                            "id": 392,
+                            "image": {
+                                "url": "https://dkstatics-public.digikala.com/digikala-bellatrix/f3a35b27e3080b6834faf9dbee3e174e81140e1a_1746616168.jpg?x-oss-process=image/resize,m_lfit,h_160,w_160/quality,q_80"
+                            },
+                            "is_digikala_service": false,
+                            "title": "عطر اورجینال",
+                            "url": {
+                                "page": "",
+                                "params": [],
+                                "queries": [],
+                                "url": "https://www.digikala.com/product-list/plp_471208924/?sort=1"
+                            }
+                        },
+                        {
+                            "id": 616,
+                            "image": {
+                                "url": "https://dkstatics-public.digikala.com/digikala-bellatrix/f434e6ef41a505736e7673375e201d8dca357085_1796132786.png?x-oss-process=image/resize,m_lfit,h_160,w_160/quality,q_80"
+                            },
+                            "is_digikala_service": true,
+                            "title": "دریافت اعتبار و وام",
+                            "url": {
+                                "page": "",
+                                "params": [],
+                                "queries": [],
+                                "url": "https://api.digikala.com/super-app/v1/sso/fintech/?redirect_url=%2F%3Fsa_user%3Dtrue"
+                            }
+                        },
+                        {
+                            "id": 773,
+                            "image": {
+                                "url": "https://dkstatics-public.digikala.com/digikala-bellatrix/8ff94f9c4b899a37e1f0307ca92e7576f8ba5097_1796138425.png?x-oss-process=image/resize,m_lfit,h_160,w_160/quality,q_80"
+                            },
+                            "is_digikala_service": false,
+                            "title": "انبارتکانی لوازم‌کودک",
+                            "url": {
+                                "page": "",
+                                "params": [],
+                                "queries": [],
+                                "url": "https://www.digikala.com/product-list/plp_478727724/?sort=7"
+                            }
+                        },
+                        {
+                            "id": 302,
+                            "image": {
+                                "url": "https://dkstatics-public.digikala.com/digikala-bellatrix/5a4e833a565248113ee8353ccbb1f838aaf05d12_1796132748.png?x-oss-process=image/resize,m_lfit,h_160,w_160/quality,q_80"
+                            },
+                            "is_digikala_service": true,
+                            "title": "طلا و نقره دیجیتال",
+                            "url": {
+                                "page": "",
+                                "params": [],
+                                "queries": [],
+                                "url": "https://www.digikala.com/wealth/my-assets/"
+                            }
+                        },
+                        {
+                            "description": "خرید انواع کالای دیجیتال از دیجی‌کالا به صورت حضوری‎‌",
+                            "id": 248,
+                            "image": {
+                                "url": "https://dkstatics-public.digikala.com/digikala-bellatrix/c4adca1015215c5318ca6f6fb89102aa24a0e480_1796157553.png?x-oss-process=image/resize,m_lfit,h_160,w_160/quality,q_80"
+                            },
+                            "is_digikala_service": false,
+                            "title": "فروشگاه حضوری دیجی‌کالا",
+                            "url": {
+                                "page": "",
+                                "params": [],
+                                "queries": [],
+                                "url": "https://www.digikala.com/landing/dkstores_general/"
+                            }
+                        },
+                        {
+                            "id": 674,
+                            "image": {
+                                "url": "https://dkstatics-public.digikala.com/digikala-bellatrix/abfb8cb2f72dcd71bd7463b23f3f6cb0ed0a7a41_1796132837.png?x-oss-process=image/resize,m_lfit,h_160,w_160/quality,q_80"
+                            },
+                            "is_digikala_service": false,
+                            "title": "سوپرمارکت",
+                            "url": {
+                                "page": "",
+                                "params": [],
+                                "queries": [],
+                                "url": "https://www.digikalajet.com/?utm_source=digikala-superweb"
+                            }
+                        },
+                        {
+                            "id": 101,
+                            "image": {
+                                "url": "https://dkstatics-public.digikala.com/digikala-bellatrix/74a5ac2c42df40e2b9e9a1f7ef2fbb87a8f13cad_1796133294.png?x-oss-process=image/resize,m_lfit,h_160,w_160/quality,q_80"
+                            },
+                            "is_digikala_service": true,
+                            "title": "اشتراک پلاس",
+                            "url": {
+                                "page": "",
+                                "params": [],
+                                "queries": [],
+                                "url": "https://www.digikala.com/landing/plusspecialoffers/"
+                            }
+                        },
+                        {
+                            "description": "با فروش در دیجی‌کالا، کسب و کارتان را به میلیون‌ها خریدار معرفی کنید!",
+                            "id": 691,
+                            "image": {
+                                "url": "https://dkstatics-public.digikala.com/digikala-bellatrix/f0909d6eae7ee548665693cfbe823b078cf70ede_1786811818.png?x-oss-process=image/resize,m_lfit,h_160,w_160/quality,q_80"
+                            },
+                            "is_digikala_service": true,
+                            "title": "در دیجی‌کالا بفروش",
+                            "url": {
+                                "page": "",
+                                "params": [],
+                                "queries": [],
+                                "url": "https://dgka.me/Vrigcm"
+                            }
+                        },
+                        {
+                            "id": 629,
+                            "image": {
+                                "url": "https://dkstatics-public.digikala.com/digikala-bellatrix/90c00fca89e03d02b1ce1975945f31e1bc2bea49_1778407356.png?x-oss-process=image/resize,m_lfit,h_160,w_160/quality,q_80"
+                            },
+                            "is_digikala_service": false,
+                            "title": "دیجی‌کالا سرویس",
+                            "url": {
+                                "page": "",
+                                "params": [],
+                                "queries": [],
+                                "url": "https://service.digikala.com/?utm_source=Digikala\u0026utm_medium=services+badge\u0026utm_id=5"
+                            }
+                        },
+                        {
+                            "description": "خدمات تخصصی، نصب و تعمیر در محل؛ سریع و مطمئن با پشتیبانی دیجی‌کالا سرویس",
+                            "id": 161,
+                            "image": {
+                                "url": "https://dkstatics-public.digikala.com/digikala-bellatrix/90c00fca89e03d02b1ce1975945f31e1bc2bea49_1771938147.png?x-oss-process=image/resize,m_lfit,h_160,w_160/quality,q_80"
+                            },
+                            "is_digikala_service": true,
+                            "title": "دیجی‌کالا سرویس",
+                            "url": {
+                                "page": "",
+                                "params": [],
+                                "queries": [],
+                                "url": "https://service.digikala.com/?utm_source=Digikala\u0026utm_medium=services+badge\u0026utm_id=5"
+                            }
+                        },
+                        {
+                            "description": "همه چیز برای این روزا",
+                            "id": 143,
+                            "image": {
+                                "url": "https://dkstatics-public.digikala.com/digikala-bellatrix/329707595e5f96a150ba945f8addc4f89a169c97_1771937703.png?x-oss-process=image/resize,m_lfit,h_160,w_160/quality,q_80"
+                            },
+                            "is_digikala_service": true,
+                            "title": "دیجی‌کالا مهر",
+                            "url": {
+                                "page": "",
+                                "params": [],
+                                "queries": [],
+                                "url": "https://mehr.digikala.com"
+                            }
+                        },
+                        {
+                            "description": "کسب درآمد از همکاری در فروش محصولات دیجی‌کالا از طریق تولید محتوا",
+                            "id": 465,
+                            "image": {
+                                "url": "https://dkstatics-public.digikala.com/digikala-bellatrix/1c4d561bc4265d58276a82e4469da6426dcbea32_1760874026.png?x-oss-process=image/resize,m_lfit,h_160,w_160/quality,q_80"
+                            },
+                            "is_digikala_service": true,
+                            "title": "همکاری در فروش دیجی کالا",
+                            "url": {
+                                "page": "",
+                                "params": [],
+                                "queries": [],
+                                "url": "https://www.digikala.com/s/n4fjou"
+                            }
+                        },
+                        {
+                            "description": "پلتفرم اختصاصی فروش عُمده موبایل و کالای دیجیتال",
+                            "id": 111,
+                            "image": {
+                                "url": "https://dkstatics-public.digikala.com/digikala-bellatrix/5a0f696a3c982cd3820e8bd037298f030d94334d_1771938061.png?x-oss-process=image/resize,m_lfit,h_160,w_160/quality,q_80"
+                            },
+                            "is_digikala_service": true,
+                            "title": "دیجی‌کالا بیزینس",
+                            "url": {
+                                "page": "",
+                                "params": [],
+                                "queries": [],
+                                "url": "https://b2b.digikala.com/?utm_source=DK\u0026utm_medium=CircleBadge\u0026utm_campaign=Dktraffic"
+                            }
+                        },
+                        {
+                            "description": "خرید کتاب و دانلود کتاب الکترونیک",
+                            "id": 107,
+                            "image": {
+                                "url": "https://dkstatics-public.digikala.com/digikala-bellatrix/c1ef1dc1b1a193f48e33a920f7f0c5e4dc5840bc_1785139639.jpg?x-oss-process=image/resize,m_lfit,h_160,w_160/quality,q_80"
+                            },
+                            "is_digikala_service": true,
+                            "title": "فیدیبو",
+                            "url": {
+                                "page": "",
+                                "params": [],
+                                "queries": [],
+                                "url": "https://fidibo.com/?utm_source=digikala\u0026utm_medium=circle_badge\u0026utm_campaign=fidibo\u0026promo_name=fidibo\u0026promo_position=circle_badge\u0026inbrowser=1"
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "id": 13,
+                "type": "cart_based_products",
+                "utm": "amazing_carousel_homepage_tab_all",
+                "url": "https://api.digikala.com/discovery/api/v1/widget-factory/widget/13"
+            },
+            {
+                "id": 9,
+                "type": "dkms_banner",
+                "utm": "dkms_top_homepage_tab_all",
+                "url": "https://api.digikala.com/discovery/api/v1/widget-factory/widget/9"
+            },
+            {
+                "id": 656,
+                "type": "horizontal_products",
+                "utm": "horizontal_products_nearby_homepage_tab_all",
+                "url": "https://api.digikala.com/discovery/api/v1/widget-factory/widget/656"
+            },
+            {
+                "id": 124,
+                "type": "dkms_banner",
+                "utm": "dkms_top_second_homepage_tab_all",
+                "url": "https://api.digikala.com/discovery/api/v1/widget-factory/widget/124"
+            },
+            {
+                "id": 15,
+                "type": "horizontal_products",
+                "utm": "personalized_category_1_homepage_tab_all",
+                "url": "https://api.digikala.com/discovery/api/v1/widget-factory/widget/15"
+            },
+            {
+                "id": 66,
+                "type": "touchpoint_group",
+                "utm": "touchpoint_group_homepage_tab_all",
+                "url": "https://api.digikala.com/discovery/api/v1/widget-factory/widget/66"
+            },
+            {
+                "id": 25,
+                "type": "dkms_banner",
+                "utm": "dkms_zone_middle_index_0_homepage_tab_all",
+                "url": "https://api.digikala.com/discovery/api/v1/widget-factory/widget/25"
+            },
+            {
+                "id": 16,
+                "type": "horizontal_products",
+                "utm": "personalized_category_2_homepage_tab_all",
+                "url": "https://api.digikala.com/discovery/api/v1/widget-factory/widget/16"
+            },
+            {
+                "id": 17,
+                "type": "horizontal_products",
+                "utm": "personalized_category_3_homepage_tab_all",
+                "url": "https://api.digikala.com/discovery/api/v1/widget-factory/widget/17"
+            },
+            {
+                "id": 11,
+                "type": "dkms_banner",
+                "utm": "dkms_middle_third_homepage_tab_all",
+                "url": "https://api.digikala.com/discovery/api/v1/widget-factory/widget/11"
+            },
+            {
+                "id": 18,
+                "type": "horizontal_products",
+                "utm": "personalized_category_4_homepage_tab_all",
+                "url": "https://api.digikala.com/discovery/api/v1/widget-factory/widget/18"
+            },
+            {
+                "id": 19,
+                "type": "horizontal_products",
+                "utm": "personalized_category_5_homepage_tab_all",
+                "url": "https://api.digikala.com/discovery/api/v1/widget-factory/widget/19"
+            },
+            {
+                "id": 281,
+                "type": "ads_video",
+                "utm": "ads_video_homepage_tab_all",
+                "url": "https://api.digikala.com/discovery/api/v1/widget-factory/widget/281"
+            },
+            {
+                "id": 20,
+                "type": "horizontal_products",
+                "utm": "personalized_category_6_homepage_tab_all",
+                "url": "https://api.digikala.com/discovery/api/v1/widget-factory/widget/20"
+            },
+            {
+                "id": 21,
+                "type": "horizontal_products",
+                "utm": "personalized_category_7_homepage_tab_all",
+                "url": "https://api.digikala.com/discovery/api/v1/widget-factory/widget/21"
+            },
+            {
+                "id": 185,
+                "type": "image_carousel",
+                "utm": "brands_web",
+                "url": "https://api.digikala.com/discovery/api/v1/widget-factory/widget/185"
+            },
+            {
+                "id": 22,
+                "type": "horizontal_products",
+                "utm": "personalized_category_8_homepage_tab_all",
+                "url": "https://api.digikala.com/discovery/api/v1/widget-factory/widget/22"
+            },
+            {
+                "id": 26,
+                "type": "dkms_banner",
+                "utm": "dkms_zone_middle_index_1_homepage_tab_all",
+                "url": "https://api.digikala.com/discovery/api/v1/widget-factory/widget/26"
+            },
+            {
+                "id": 615,
+                "type": "ordered_products",
+                "utm": "trending_products_homepage_tab_all",
+                "url": "https://api.digikala.com/discovery/api/v1/widget-factory/widget/615"
+            },
+            {
+                "id": 29,
+                "type": "dkms_banner",
+                "utm": "dkms_middle_third_other_homepage_tab_all",
+                "url": "https://api.digikala.com/discovery/api/v1/widget-factory/widget/29"
+            },
+            {
+                "id": 12,
+                "type": "ordered_products",
+                "utm": "trending_products_homepage_tab_all",
+                "url": "https://api.digikala.com/discovery/api/v1/widget-factory/widget/12"
+            }
+        ]
+    },
+    "status": 200
+}
