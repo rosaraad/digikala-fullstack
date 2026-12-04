@@ -8,9 +8,16 @@
       "Segoe UI Symbol", "Noto Color Emoji";
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
       "Courier New", monospace;
+    --color-orange-500: oklch(70.5% 0.213 47.604);
+    --color-yellow-50: oklch(98.7% 0.026 102.212);
     --color-gray-300: oklch(87.2% 0.01 258.338);
+    --color-gray-400: oklch(70.7% 0.022 261.325);
     --color-white: #fff;
+    --spacing: 0.25rem;
     --font-weight-bold: 700;
+    --font-weight-extrabold: 800;
+    --default-transition-duration: 150ms;
+    --default-transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
     --default-font-family: var(--font-sans);
     --default-mono-font-family: var(--font-mono);
     --font-yekan: "yekan", sans-serif;
@@ -174,11 +181,29 @@
   .relative {
     position: relative;
   }
+  .inset-0 {
+    inset: 0px;
+  }
   .top-0 {
     top: 0px;
   }
+  .top-\[175px\] {
+    top: 175px;
+  }
   .right-0 {
     right: 0px;
+  }
+  .z-\[1\] {
+    z-index: 1;
+  }
+  .z-\[10\] {
+    z-index: 10;
+  }
+  .z-\[50\] {
+    z-index: 50;
+  }
+  .z-\[100\] {
+    z-index: 100;
   }
   .container {
     width: 100%;
@@ -201,17 +226,53 @@
   .mx-auto {
     margin-inline: auto;
   }
+  .mt-2 {
+    margin-top: calc(var(--spacing) * 2);
+  }
+  .mt-\[5px\] {
+    margin-top: 5px;
+  }
+  .mt-\[7px\] {
+    margin-top: 7px;
+  }
+  .mt-\[10px\] {
+    margin-top: 10px;
+  }
   .mt-\[12px\] {
     margin-top: 12px;
+  }
+  .mt-\[13px\] {
+    margin-top: 13px;
   }
   .mt-\[14px\] {
     margin-top: 14px;
   }
-  .mt-\[72px\] {
-    margin-top: 72px;
+  .mt-\[15px\] {
+    margin-top: 15px;
+  }
+  .mt-\[170px\] {
+    margin-top: 170px;
+  }
+  .mt-\[200px\] {
+    margin-top: 200px;
+  }
+  .mt-\[370px\] {
+    margin-top: 370px;
+  }
+  .mt-\[400px\] {
+    margin-top: 400px;
+  }
+  .mt-\[500px\] {
+    margin-top: 500px;
   }
   .mr-\[58px\] {
     margin-right: 58px;
+  }
+  .line-clamp-2 {
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
   }
   .block {
     display: block;
@@ -219,11 +280,11 @@
   .flex {
     display: flex;
   }
-  .h-\[13px\] {
-    height: 13px;
+  .grid {
+    display: grid;
   }
-  .h-\[16px\] {
-    height: 16px;
+  .aspect-\[460\/183\] {
+    aspect-ratio: 460/183;
   }
   .h-\[17px\] {
     height: 17px;
@@ -231,8 +292,8 @@
   .h-\[20px\] {
     height: 20px;
   }
-  .h-\[24px\] {
-    height: 24px;
+  .h-\[25px\] {
+    height: 25px;
   }
   .h-\[32px\] {
     height: 32px;
@@ -246,26 +307,47 @@
   .h-\[45px\] {
     height: 45px;
   }
-  .h-\[48px\] {
-    height: 48px;
+  .h-\[53px\] {
+    height: 53px;
   }
   .h-\[65px\] {
     height: 65px;
   }
+  .h-\[75px\] {
+    height: 75px;
+  }
   .h-\[77px\] {
     height: 77px;
+  }
+  .h-\[115px\] {
+    height: 115px;
+  }
+  .h-\[120px\] {
+    height: 120px;
   }
   .h-\[172px\] {
     height: 172px;
   }
-  .h-\[f\] {
-    height: f;
+  .h-\[182px\] {
+    height: 182px;
+  }
+  .h-\[230px\] {
+    height: 230px;
+  }
+  .h-\[270px\] {
+    height: 270px;
+  }
+  .h-\[300px\] {
+    height: 300px;
+  }
+  .h-\[425px\] {
+    height: 425px;
+  }
+  .h-fit {
+    height: fit-content;
   }
   .h-full {
     height: 100%;
-  }
-  .w-\[4px\] {
-    width: 4px;
   }
   .w-\[17px\] {
     width: 17px;
@@ -273,14 +355,14 @@
   .w-\[20px\] {
     width: 20px;
   }
-  .w-\[24px\] {
-    width: 24px;
+  .w-\[25px\] {
+    width: 25px;
   }
   .w-\[32px\] {
     width: 32px;
   }
-  .w-\[35px\] {
-    width: 35px;
+  .w-\[37px\] {
+    width: 37px;
   }
   .w-\[38px\] {
     width: 38px;
@@ -291,38 +373,44 @@
   .w-\[45px\] {
     width: 45px;
   }
-  .w-\[48px\] {
-    width: 48px;
-  }
   .w-\[50px\] {
     width: 50px;
   }
-  .w-\[55px\] {
-    width: 55px;
-  }
-  .w-\[60px\] {
-    width: 60px;
+  .w-\[53px\] {
+    width: 53px;
   }
   .w-\[63px\] {
     width: 63px;
   }
-  .w-\[64px\] {
-    width: 64px;
-  }
   .w-\[65px\] {
     width: 65px;
   }
-  .w-\[66px\] {
-    width: 66px;
+  .w-\[108px\] {
+    width: 108px;
   }
-  .w-\[px\] {
-    width: px;
+  .w-\[115px\] {
+    width: 115px;
+  }
+  .w-\[120px\] {
+    width: 120px;
+  }
+  .w-\[130px\] {
+    width: 130px;
+  }
+  .w-\[445px\] {
+    width: 445px;
+  }
+  .w-fit {
+    width: fit-content;
   }
   .w-full {
     width: 100%;
   }
   .w-screen {
     width: 100vw;
+  }
+  .max-w-full {
+    max-width: 100%;
   }
   .flex-1 {
     flex: 1;
@@ -336,6 +424,15 @@
   .cursor-pointer {
     cursor: pointer;
   }
+  .grid-cols-1 {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+  }
+  .grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .grid-rows-2 {
+    grid-template-rows: repeat(2, minmax(0, 1fr));
+  }
   .flex-col {
     flex-direction: column;
   }
@@ -348,14 +445,32 @@
   .justify-center {
     justify-content: center;
   }
+  .justify-evenly {
+    justify-content: space-evenly;
+  }
+  .gap-\[10px\] {
+    gap: 10px;
+  }
+  .gap-x-\[2px\] {
+    column-gap: 2px;
+  }
+  .gap-x-\[4px\] {
+    column-gap: 4px;
+  }
   .gap-x-\[8px\] {
     column-gap: 8px;
+  }
+  .gap-x-\[10px\] {
+    column-gap: 10px;
   }
   .gap-x-\[14px\] {
     column-gap: 14px;
   }
-  .overflow-clip {
-    overflow: clip;
+  .gap-x-\[15px\] {
+    column-gap: 15px;
+  }
+  .gap-x-\[20px\] {
+    column-gap: 20px;
   }
   .overflow-hidden {
     overflow: hidden;
@@ -363,17 +478,20 @@
   .overflow-x-auto {
     overflow-x: auto;
   }
-  .overflow-x-clip {
-    overflow-x: clip;
-  }
-  .overflow-x-hidden {
-    overflow-x: hidden;
-  }
   .overflow-y-hidden {
     overflow-y: hidden;
   }
+  .rounded-\[5px\] {
+    border-radius: 5px;
+  }
+  .rounded-\[7px\] {
+    border-radius: 7px;
+  }
   .rounded-\[10px\] {
     border-radius: 10px;
+  }
+  .rounded-\[15px\] {
+    border-radius: 15px;
   }
   .rounded-full {
     border-radius: calc(infinity * 1px);
@@ -385,11 +503,35 @@
   .border-gray-300 {
     border-color: var(--color-gray-300);
   }
+  .bg-\[\#D22C4E\] {
+    background-color: #D22C4E;
+  }
+  .bg-\[\#D43232\] {
+    background-color: #D43232;
+  }
   .bg-\[\#F2F3F5\] {
     background-color: #F2F3F5;
   }
+  .bg-\[\#FFECD2\] {
+    background-color: #FFECD2;
+  }
+  .bg-\[\#FFF9E5\] {
+    background-color: #FFF9E5;
+  }
   .bg-white {
     background-color: var(--color-white);
+  }
+  .bg-yellow-50\/70 {
+    background-color: color-mix(in srgb, oklch(98.7% 0.026 102.212) 70%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-yellow-50) 70%, transparent);
+    }
+  }
+  .object-cover {
+    object-fit: cover;
+  }
+  .p-\[3px\] {
+    padding: 3px;
   }
   .p-\[6px\] {
     padding: 6px;
@@ -397,50 +539,59 @@
   .p-\[8px\] {
     padding: 8px;
   }
+  .p-\[15px\] {
+    padding: 15px;
+  }
   .px-\[8px\] {
     padding-inline: 8px;
   }
   .px-\[10px\] {
     padding-inline: 10px;
   }
+  .px-\[20px\] {
+    padding-inline: 20px;
+  }
   .py-\[8px\] {
     padding-block: 8px;
+  }
+  .py-\[16px\] {
+    padding-block: 16px;
+  }
+  .py-\[18px\] {
+    padding-block: 18px;
   }
   .pt-\[8px\] {
     padding-top: 8px;
   }
-  .pt-\[9px\] {
-    padding-top: 9px;
-  }
-  .pt-\[10px\] {
-    padding-top: 10px;
-  }
-  .pt-\[12px\] {
-    padding-top: 12px;
-  }
   .pr-\[8px\] {
     padding-right: 8px;
-  }
-  .pr-\[10px\] {
-    padding-right: 10px;
   }
   .pr-\[15px\] {
     padding-right: 15px;
   }
+  .pr-\[16px\] {
+    padding-right: 16px;
+  }
   .pr-\[20px\] {
     padding-right: 20px;
   }
-  .pl-\[8px\] {
-    padding-left: 8px;
+  .pl-0 {
+    padding-left: 0px;
   }
-  .pl-\[10px\] {
-    padding-left: 10px;
+  .pl-\[16px\] {
+    padding-left: 16px;
   }
   .text-center {
     text-align: center;
   }
+  .text-left {
+    text-align: left;
+  }
   .font-yekan {
     font-family: var(--font-yekan);
+  }
+  .text-\[10px\] {
+    font-size: 10px;
   }
   .text-\[11px\] {
     font-size: 11px;
@@ -451,16 +602,30 @@
   .text-\[13px\] {
     font-size: 13px;
   }
+  .text-\[14px\] {
+    font-size: 14px;
+  }
   .text-\[15px\] {
     font-size: 15px;
   }
-  .leading-\[13px\] {
-    --tw-leading: 13px;
-    line-height: 13px;
+  .leading-\[17px\] {
+    --tw-leading: 17px;
+    line-height: 17px;
   }
   .font-bold {
     --tw-font-weight: var(--font-weight-bold);
     font-weight: var(--font-weight-bold);
+  }
+  .font-extrabold {
+    --tw-font-weight: var(--font-weight-extrabold);
+    font-weight: var(--font-weight-extrabold);
+  }
+  .break-normal {
+    overflow-wrap: normal;
+    word-break: normal;
+  }
+  .whitespace-normal {
+    white-space: normal;
   }
   .whitespace-nowrap {
     white-space: nowrap;
@@ -468,8 +633,37 @@
   .text-\[\#934C0E\] {
     color: #934C0E;
   }
+  .text-gray-400 {
+    color: var(--color-gray-400);
+  }
+  .text-orange-500 {
+    color: var(--color-orange-500);
+  }
+  .text-white {
+    color: var(--color-white);
+  }
+  .line-through {
+    text-decoration-line: line-through;
+  }
   .filter {
     filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, );
+  }
+  .transition-all {
+    transition-property: all;
+    transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+    transition-duration: var(--tw-duration, var(--default-transition-duration));
+  }
+  .duration-300 {
+    --tw-duration: 300ms;
+    transition-duration: 300ms;
+  }
+  @media (hover: hover) {
+    .hover\:bg-\[\#E40238\]:hover {
+      background-color: #E40238;
+    }
+    .hover\:text-white:hover {
+      color: var(--color-white);
+    }
   }
   @media (width >= 64rem) {
     .lg\:hidden {
@@ -483,12 +677,14 @@
   font-weight: normal;
   font-style: normal;
 }
-.header-top {
-  scrollbar-width: none;
-  -ms-overflow-style: none;
-}
-.header-top::-webkit-scrollbar {
-  display: none;
+@layer utilities {
+  .hide-scrollbar {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
 }
 @property --tw-rotate-x {
   syntax: "*";
@@ -576,6 +772,10 @@
   syntax: "*";
   inherits: false;
 }
+@property --tw-duration {
+  syntax: "*";
+  inherits: false;
+}
 @layer properties {
   @supports ((-webkit-hyphens: none) and (not (margin-trim: block))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
     *, ::before, ::after, ::backdrop {
@@ -600,6 +800,7 @@
       --tw-drop-shadow-color: initial;
       --tw-drop-shadow-alpha: 100%;
       --tw-drop-shadow-size: initial;
+      --tw-duration: initial;
     }
   }
 }

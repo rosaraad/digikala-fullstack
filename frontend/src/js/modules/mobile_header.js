@@ -6,7 +6,7 @@ const mobile_header = async () => {
             return `
             <a href="">
             <div
-                class="w-[65px] h-[65px] flex flex-col justify-between rounded-[10px] bg-white border-[1px] border-gray-300 shrink-0 p-[6px]">
+                class="w-[65px] h-[65px] flex flex-col justify-between rounded-[10px] bg-white hover:bg-[#E40238] hover:text-white transition-all duration-300  border-[1px] border-gray-300 shrink-0 p-[6px]">
                 <div class="flex items-center justify-center w-[32px] h-[32px] mx-auto">
                 <img class="w-full h-full" src=${item.image} alt=${item.alt}>
                 </div>
@@ -16,7 +16,6 @@ const mobile_header = async () => {
             `
         });
         document.querySelector(".mobile-header-items").innerHTML = mb.join(" ")
-        console.log(res)
     }
     catch (error) {
         console.log(error.message);

@@ -11,11 +11,13 @@
     --font-yekan: "yekan", sans-serif;
 }
 
-.header-top {
-    scrollbar-width: none;
-    -ms-overflow-style: none;
-}
+@layer utilities {
+    .hide-scrollbar {
+        scrollbar-width: none;
+        -ms-overflow-style: none;
+    }
 
-.header-top::-webkit-scrollbar {
-    display: none;
+    .hide-scrollbar::-webkit-scrollbar {
+        display: none;
+    }
 }

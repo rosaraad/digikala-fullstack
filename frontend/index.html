@@ -9,10 +9,10 @@
 </head>
 
 <body class="w-screen bg-[#F2F3F5] font-yekan">
-  <div class="container w-full">
-    <div class="header-mobile relative block lg:hidden w-full h-[172px] py-[8px]">
+  <div class="container w-full mx-auto pr-[8px]">
+    <div class="header-mobile fixed z-[50] top-0 right-0 bg-[#F2F3F5] block lg:hidden w-full h-[172px] py-[8px]">
       <div
-        class="header-top flex gap-x-[8px] px-[8px] items-center justify-between overflow-x-auto overflow-y-hidden whitespace-nowrap">
+        class="header-top z-[100] flex gap-x-[8px] px-[8px] items-center justify-between overflow-x-auto overflow-y-hidden whitespace-nowrap hide-scrollbar">
         <div class="absolute top-0 right-0 w-[63px] h-[77px] pr-[8px] pt-[8px] flex bg-[#F2F3F5]">
           <a href="">
             <div
@@ -36,11 +36,65 @@
           </a>
         </div>
       </div>
-      <div class="header-btm text-[#934C0E] mt-[14px] text-[13px] pr-[20px] flex items-center cursor-pointer">
+      <div class="header-btm text-[#934C0E] w-fit mt-[14px] text-[13px] pr-[20px] flex items-center cursor-pointer">
         <img class="w-[17px] h-[17px]" src="./src/images/location-24.png" alt="">
         انتخاب آدرس
       </div>
     </div>
+    <div
+      class="slider mt-[170px] w-full max-w-full h-[182px] flex justify-center items-center gap-x-[8px] overflow-hidden">
+    </div>
+    <div class="main mt-[13px] w-full h-fit bg-white rounded-[15px]">
+      <div
+        class="badge flex gap-x-[20px] px-[20px] py-[18px] items-center justify-between overflow-x-auto overflow-y-hidden whitespace-nowrap hide-scrollbar">
+      </div>
+      <div class="incredible flex flex-col justify-between w-full h-[300px] py-[16px] pl-0 bg-[#D22C4E]">
+        <div class="inc-top flex items-center justify-between px-[20px]">
+          <div class="flex gap-x-[10px]">
+            <img class="w-[25px] h-[25px]" src="./src/images/incred-2.svg" alt="">
+            <img class="w-[108px]" src="./src/images/incred-1.svg" alt="">
+          </div>
+          <a href="">
+            <div class="text-white text-[14px]">همه</div>
+          </a>
+        </div>
+        <div class="inc-btm flex gap-x-[2px] overflow-x-auto pl-[16px] overflow-y-hidden hide-scrollbar">
+          <div class="inc-btm-items flex gap-x-[2px] pr-[16px]"></div>
+          <div class="inc-btm-last-item w-[130px] h-[230px] bg-white shrink-0 flex items-center justify-center">
+            <a href="">
+              <div class="w-fit h-fit">
+                <div class="w-[40px] h-[40px] border-[1px] rounded-full mx-auto flex items-center justify-center">←
+                </div>
+                <div class="text-[14px] w-fit mx-auto mt-[10px]">مشاهده همه</div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+      </div>
+      <div
+        class="banner_1 w-full h-fit mx-auto p-[15px] grid grid-cols-2 grid-rows-2 gap-[10px] items-center justify-evenly">
+      </div>
+      <div class="products_1 w-full h-[425px] p-[15px] bg-[#FFF9E5]">
+        <div class="top">۳ ساعته تحویل بگیر!</div>
+        <div
+          class="mid w-full h-[75px] bg-[#FFECD2] rounded-[5px] mt-[12px] p-[15px] text-[13px] flex flex-col justify-between">
+          <div>برای بررسی امکان ارسال، آدرس را انتخاب کنید.</div>
+          <div class="text-left text-orange-500"><a href="">انتخاب آدرس</a></div>
+        </div>
+        <div class="btm flex gap-x-[15px] overflow-x-auto pl-[16px] overflow-y-hidden hide-scrollbar mt-[12px]"></div>
+      </div>
+      <div
+        class="banner_2 w-full h-fit mx-auto p-[15px] grid grid-cols-2 grid-rows-2 gap-[10px] items-center justify-evenly">
+      </div>
+      <div
+        class="banner_3 w-full h-fit mx-auto p-[15px] grid grid-cols-1 grid-rows-2 gap-[10px] items-center justify-evenly">
+      </div>
+      <div
+        class="banner_4 w-full h-fit mx-auto p-[15px] grid grid-cols-1 grid-rows-2 gap-[10px] items-center justify-evenly">
+      </div>
+    </div>
+
   </div>
 
 
