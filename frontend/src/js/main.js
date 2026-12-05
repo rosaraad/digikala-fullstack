@@ -7,6 +7,17 @@ import banner_2 from "./modules/banner_2"
 import banner_3 from "./modules/banner_3"
 import banner_4 from "./modules/banner_4"
 import products_1 from "./modules/products_1"
+import products_2 from "./modules/products_2"
+import products_3 from "./modules/products_3"
+import products_4 from "./modules/products_4"
+import products_5 from "./modules/products_5"
+import products_6 from "./modules/products_6"
+import products_7 from "./modules/products_7"
+import products_8 from "./modules/products_8"
+import products_9 from "./modules/products_9"
+import brands from "./modules/brands"
+import hottest from "./modules/hottest"
+import trending from "./modules/trending"
 
 mobile_header()
 slider()
@@ -17,3 +28,14 @@ banner_2()
 banner_3()
 banner_4()
 products_1()
+products_2()
+products_3()
+products_4()
+products_5()
+products_6()
+products_7()
+products_8()
+products_9()
+brands()
+trending()
+hottest()
