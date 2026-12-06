@@ -15,7 +15,7 @@ const products_1 = async () => {
                                 <div>${(item.rating.rate / 20).toFixed(1)}</div>
                             </div>
                         </div>
-                        <div class="title line-clamp-2 mt-[15px] text-[14px] font-bold px-[8px] text-zinc-600">${item.title}</div>
+                        <div class="title line-clamp-2 mt-[15px] text-[14px] lg:text-[17px] font-bold px-[8px] text-zinc-600">${item.title}</div>
                     </div>
                     <div class="relative z-0">
                         ${Number(item.price.exact_discount_percent) > 0 ? `

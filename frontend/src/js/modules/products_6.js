@@ -5,7 +5,7 @@ const products_6 = async () => {
         const mb = res.products.map((item) => {
             return `
                 <a href="">
-                    <div class="item w-[140px] h-[275px] pb-1 border-[1px] border-gray-200 rounded-[10px] overflow-hidden flex flex-col justify-between items-center">
+                    <div class="item w-[140px] h-[275px] lg:w-[160px] lg:h-[295px] p-1 border-[1px] border-gray-200 rounded-[10px] overflow-hidden flex flex-col justify-between items-center">
                         <div>
                             <div class="w-full h-[140px] mx-auto relative">
                                 <img class="w-full h-full object-cover absolute top-1/2 right-1/2 translate-x-1/2 -translate-y-1/2" src="${item.image.url}" alt="">
@@ -14,7 +14,7 @@ const products_6 = async () => {
                                     <div class="">${(item.rating.rate / 20).toFixed(1)}</div>
                                 </div>
                             </div>
-                            <div class="title line-clamp-2 mt-[15px] text-[14px] font-bold px-[8px] text-zinc-600">${item.title}</div>
+                            <div class="title line-clamp-2 mt-[15px] text-[14px] lg:text-[17px] font-bold px-[8px] text-zinc-600">${item.title}</div>
                         </div>
                         <div>
                             ${Number(item.price.exact_discount_percent) > 0 ? `

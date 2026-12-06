@@ -5,7 +5,7 @@ const banner_1 = async () => {
         const mb = res.map((item) => {
             return `
                 <a href="">
-                    <div class="item w-full h-[115px] rounded-[7px] overflow-hidden">
+                    <div class="item w-full h-[115px] lg:h-[235px] rounded-[7px] lg:rounded-[15px] overflow-hidden">
                         <img class="w-full h-full object-cover" src="${item.image.url}" alt="${item.title}">
                     </div>
                 </a>

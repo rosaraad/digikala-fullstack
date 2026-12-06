@@ -15,6 +15,7 @@ import products_6 from "./modules/products_6"
 import products_7 from "./modules/products_7"
 import products_8 from "./modules/products_8"
 import products_9 from "./modules/products_9"
+import category from "./modules/category"
 import brands from "./modules/brands"
 import hottest from "./modules/hottest"
 import trending from "./modules/trending"
@@ -36,6 +37,7 @@ products_6()
 products_7()
 products_8()
 products_9()
+category()
 brands()
 trending()
 hottest()

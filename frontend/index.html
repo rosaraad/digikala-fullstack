@@ -63,8 +63,8 @@
       <!--end badge-->
 
       <!--incredible-->
-      <div class="incredible flex flex-col justify-between w-full h-[300px] py-[16px] pl-0 bg-[#D22C4E]">
-        <div class="inc-top flex items-center justify-between pr-[20px]">
+      <div class="incredible flex flex-col justify-between w-full h-[300px] lg:h-[320px] py-[16px] pl-0 bg-[#D22C4E] lg:rounded-[14px]">
+        <div class="inc-top lg:hidden flex items-center justify-between pr-[20px]">
           <div class="flex gap-x-[10px]">
             <img class="w-[25px] h-[25px]" src="./src/images/incred-2.svg" alt="">
             <img class="w-[108px]" src="./src/images/incred-1.svg" alt="">
@@ -73,9 +73,12 @@
             <div class="text-white text-[14px]">همه</div>
           </a>
         </div>
-        <div class="inc-btm flex gap-x-[2px] overflow-x-auto pl-[16px] overflow-y-hidden hide-scrollbar">
-          <div class="inc-btm-items flex gap-x-[2px] pr-[16px]"></div>
-          <div class="inc-btm-last-item w-[130px] h-[230px] bg-white shrink-0 flex items-center justify-center">
+        <div class="inc-btm flex gap-x-[2px] lg:gap-x-[4px] overflow-x-auto pl-[16px] overflow-y-hidden hide-scrollbar">
+          <div class="inc-btm-first-item hidden lg:w-[165px] lg:h-[280px] bg-[#D22C4E] shrink-0 flex items-center justify-center">
+            
+          </div>
+          <div class="inc-btm-items flex gap-x-[2px] lg:gap-x-[4px] pr-[16px]"></div>
+          <div class="inc-btm-last-item w-[130px] h-[230px] lg:w-[165px] lg:h-[280px] bg-white shrink-0 flex items-center justify-center">
             <a href="">
               <div class="w-fit h-fit">
                 <div class="w-[40px] h-[40px] border-[1px] rounded-full mx-auto flex items-center justify-center">←
@@ -91,15 +94,15 @@
 
       <!--banner_1-->
       <div
-        class="banner_1 w-full h-fit mx-auto p-[15px] grid grid-cols-2 grid-rows-2 gap-[10px] items-center justify-evenly">
+        class="banner_1 w-full h-fit mx-auto p-[15px] grid grid-cols-2 grid-rows-2 lg:grid-cols-4 lg:grid-rows-1 gap-[10px] items-center justify-evenly">
       </div>
       <!--end banner_1-->
 
       <!--products_1-->
-      <div class="products_1 w-full h-[425px] p-[15px] bg-[#FFF9E5]">
+      <div class="products_1 w-full h-[425px] p-[15px] lg:text-[23px] bg-[#FFF9E5]">
         <div class="top">۳ ساعته تحویل بگیر!</div>
         <div
-          class="mid w-full h-[75px] bg-[#FFECD2] rounded-[5px] mt-[12px] p-[15px] text-[13px] flex flex-col justify-between">
+          class="mid w-full h-fit bg-[#FFECD2] rounded-[5px] mt-[12px] p-[15px] text-[13px] lg:text-[16px] flex justify-between">
           <div>برای بررسی امکان ارسال، آدرس را انتخاب کنید.</div>
           <div class="text-left text-orange-500"><a href="">انتخاب آدرس</a></div>
         </div>
@@ -109,56 +112,60 @@
 
       <!--banner_2-->
       <div
-        class="banner_2 w-full h-fit mx-auto p-[15px] grid grid-cols-2 grid-rows-2 gap-[10px] items-center justify-evenly">
+        class="banner_2 w-full h-fit mx-auto p-[15px] grid grid-cols-2 grid-rows-2 lg:grid-cols-4 lg:grid-rows-1 gap-[10px] items-center justify-evenly">
       </div>
       <!--end banner_2-->
 
       <!--products_2-->
-      <div class="products_2 w-full h-[350px] pr-[15px] mt-[15px]">
+      <div class="products_2 w-full h-fit pr-[20px] mt-[15px] lg:border-[1px] lg:border-gray-200 lg:py-[15px] lg:rounded-[15px]">
         <div class="top">
           <div class="flex items-center justify-between">
-            <div class="title text-[18px] font-bold"></div>
+            <div class="title text-[18px] lg:text-[23px] font-bold"></div>
             <a href="">
               <div class="text-[14px] pl-[15px]">همه</div>
             </a>
           </div>
-          <div class="desc text-gray-600 text-[14px]"></div>
+          <div class="desc text-gray-600 text-[14px] lg:text-[16px]"></div>
         </div>
         <div class="btm flex gap-x-[15px] overflow-x-auto overflow-y-hidden hide-scrollbar mt-[12px]"></div>
       </div>
       <!--end products_2-->
 
+      <!--category-->
+      <div class="category w-full h-[240px] lg:h-[300px] px-[15px] mt-[15px] lg:mt-[30px] flex flex-col flex-wrap justify-between gap-x-[17px] gap-x-[30px] overflow-x-auto overflow-y-hidden hide-scrollbar"></div>
+      <!--end category-->
+
       <!--banner_3-->
       <div
-        class="banner_3 w-full h-fit mx-auto p-[15px] grid grid-cols-1 grid-rows-2 gap-[10px] items-center justify-evenly">
+        class="banner_3 w-full h-fit mx-auto p-[15px] grid grid-cols-1 grid-rows-2 lg:grid-cols-2 lg:grid-rows-1 gap-[10px] items-center justify-evenly mt-[15px]">
       </div>
       <!--end banner_3-->
 
       <!--products_3-->
-      <div class="products_3 w-full h-[350px] pr-[15px] mt-[15px]">
+      <div class="products_3 w-full h-fit pr-[20px] mt-[15px] lg:border-[1px] lg:border-gray-200 lg:py-[15px] lg:rounded-[15px]">
         <div class="top">
           <div class="flex items-center justify-between">
-            <div class="title text-[18px] font-bold"></div>
+            <div class="title text-[18px] lg:text-[23px] font-bold"></div>
             <a href="">
               <div class="text-[14px] pl-[15px]">همه</div>
             </a>
           </div>
-          <div class="desc text-gray-600 text-[14px]"></div>
+          <div class="desc text-gray-600 text-[14px] lg:text-[17px]"></div>
         </div>
         <div class="btm flex gap-x-[15px] overflow-x-auto overflow-y-hidden hide-scrollbar mt-[12px]"></div>
-      </div>
+      </div> 
       <!--end products_3-->
 
       <!--products_4-->
-      <div class="products_4 w-full h-[350px] pr-[15px] mt-[15px]">
+      <div class="products_4 w-full h-fit pr-[20px] mt-[15px] lg:border-[1px] lg:border-gray-200 lg:py-[15px] lg:rounded-[15px] lg:mt-[20px]">
         <div class="top">
           <div class="flex items-center justify-between">
-            <div class="title text-[18px] font-bold"></div>
+            <div class="title text-[18px] lg:text-[23px] font-bold"></div>
             <a href="">
               <div class="text-[14px] pl-[15px]">همه</div>
             </a>
           </div>
-          <div class="desc text-gray-600 text-[14px]"></div>
+          <div class="desc text-gray-600 text-[14px] lg:text-[17px]"></div>
         </div>
         <div class="btm flex gap-x-[15px] overflow-x-auto overflow-y-hidden hide-scrollbar mt-[12px]"></div>
       </div>
@@ -166,73 +173,73 @@
 
       <!--banner_4-->
       <div
-        class="banner_4 w-full h-fit mx-auto p-[15px] grid grid-cols-1 grid-rows-2 gap-[10px] items-center justify-evenly">
+        class="banner_4 w-full h-fit mx-auto p-[15px] grid grid-cols-1 grid-rows-2 lg:grid-cols-2 lg:grid-rows-1 gap-[10px] items-center justify-evenly mt-[15px]">
       </div>
       <!--end banner_4-->
 
       <!--products_5-->
-      <div class="products_5 w-full h-[350px] pr-[15px] mt-[15px]">
+      <div class="products_5 w-full w-full h-fit pr-[20px] mt-[15px] lg:border-[1px] lg:border-gray-200 lg:py-[15px] lg:rounded-[15px]">
         <div class="top">
           <div class="flex items-center justify-between">
-            <div class="title text-[18px] font-bold"></div>
+            <div class="title text-[18px] lg:text-[23px] font-bold"></div>
             <a href="">
               <div class="text-[14px] pl-[15px]">همه</div>
             </a>
           </div>
-          <div class="desc text-gray-600 text-[14px]"></div>
+          <div class="desc text-gray-600 text-[14px] lg:text-[17px]"></div>
         </div>
         <div class="btm flex gap-x-[15px] overflow-x-auto overflow-y-hidden hide-scrollbar mt-[12px]"></div>
       </div>
       <!--end products_5-->
 
       <!--products_6-->
-      <div class="products_6 w-full h-[350px] pr-[15px] mt-[15px]">
+      <div class="products_6 w-full h-fit pr-[20px] mt-[15px] lg:border-[1px] lg:border-gray-200 lg:py-[15px] lg:rounded-[15px] lg:mt-[20px]">
         <div class="top">
           <div class="flex items-center justify-between">
-            <div class="title text-[18px] font-bold"></div>
+            <div class="title text-[18px] lg:text-[23px] font-bold"></div>
             <a href="">
               <div class="text-[14px] pl-[15px]">همه</div>
             </a>
           </div>
-          <div class="desc text-gray-600 text-[14px]"></div>
+          <div class="desc text-gray-600 text-[14px] lg:text-[17px]"></div>
         </div>
         <div class="btm flex gap-x-[15px] overflow-x-auto overflow-y-hidden hide-scrollbar mt-[12px]"></div>
       </div>
       <!--end products_6-->
 
       <!--products_7-->
-      <div class="products_7 w-full h-[350px] pr-[15px] mt-[15px]">
+      <div class="products_7 w-full h-fit pr-[20px] mt-[15px] lg:border-[1px] lg:border-gray-200 lg:py-[15px] lg:rounded-[15px] lg:mt-[20px]">
         <div class="top">
           <div class="flex items-center justify-between">
-            <div class="title text-[18px] font-bold"></div>
+            <div class="title text-[18px] lg:text-[23px] font-bold"></div>
             <a href="">
               <div class="text-[14px] pl-[15px]">همه</div>
             </a>
           </div>
-          <div class="desc text-gray-600 text-[14px]"></div>
+          <div class="desc text-gray-600 text-[14px] lg:text-[17px]"></div>
         </div>
         <div class="btm flex gap-x-[15px] overflow-x-auto overflow-y-hidden hide-scrollbar mt-[12px]"></div>
       </div>
       <!--end products_7-->
 
       <!--products_8-->
-      <div class="products_8 w-full h-[350px] pr-[15px] mt-[15px]">
+      <div class="products_8 w-full w-full h-fit pr-[20px] mt-[15px] lg:border-[1px] lg:border-gray-200 lg:py-[15px] lg:rounded-[15px] lg:mt-[20px]">
         <div class="top">
           <div class="flex items-center justify-between">
-            <div class="title text-[18px] font-bold"></div>
+            <div class="title text-[18px] lg:text-[23px] font-bold"></div>
             <a href="">
               <div class="text-[14px] pl-[15px]">همه</div>
             </a>
           </div>
-          <div class="desc text-gray-600 text-[14px]"></div>
+          <div class="desc text-gray-600 text-[14px] lg:text-[17px]"></div>
         </div>
         <div class="btm flex gap-x-[15px] overflow-x-auto pl-[16px] overflow-y-hidden hide-scrollbar mt-[12px]"></div>
       </div>
       <!--end products_8-->
 
       <!--brands-->
-      <div class="brands w-full h-fit pr-[15px] mt-[15px]">
-        <div class="title text-[18px] font-bold">محبوب‌ترین برندها</div>
+      <div class="brands w-full h-fit pr-[15px] mt-[15px] lg:mt-[20px] lg:border-[1px] lg:border-gray-200 lg:py-[15px] lg:rounded-[15px]">
+        <div class="title text-[18px] lg:text-[23px] font-bold">محبوب‌ترین برندها</div>
         <div
           class="main flex gap-x-[12px] items-center justify-between overflow-x-auto overflow-y-hidden hide-scrollbar mt-[10px]">
         </div>
@@ -240,34 +247,34 @@
       <!--end brands-->
 
       <!--products_9-->
-      <div class="products_9 w-full h-[350px] pr-[15px] mt-[30px]">
+      <div class="products_9 w-full h-fit pr-[20px] mt-[15px] lg:border-[1px] lg:border-gray-200 lg:py-[15px] lg:rounded-[15px] lg:mt-[20px]">
         <div class="top">
           <div class="flex items-center justify-between">
-            <div class="title text-[18px] font-bold"></div>
+            <div class="title text-[18px] lg:text-[23px] font-bold"></div>
             <a href="">
               <div class="text-[14px] pl-[15px]">همه</div>
             </a>
           </div>
-          <div class="desc text-gray-600 text-[14px]"></div>
+          <div class="desc text-gray-600 text-[14px] lg:text-[17px]"></div>
         </div>
         <div class="btm flex gap-x-[15px] overflow-x-auto overflow-y-hidden hide-scrollbar mt-[12px]"></div>
       </div>
       <!--end products_9-->
 
       <!--trending-->
-      <div class="trending w-full mt-[15px] pr-[15px]">
-        <div class="title text-[18px] font-bold"></div>
+      <div class="trending w-full h-fit pr-[20px] mt-[15px] lg:border-[1px] lg:border-gray-200 lg:py-[15px] lg:rounded-[15px] lg:mt-[25px]">
+        <div class="title text-[18px] lg:text-[23px] font-bold"></div>
         <div class="w-full overflow-x-auto overflow-y-hidden hide-scrollbar mt-[12px]">
-          <div class="main w-max grid grid-rows-3 grid-flow-col auto-cols-[60vw] gap-[10px]"></div>
+          <div class="main w-max grid grid-rows-3 grid-flow-col auto-cols-[60vw] lg:auto-cols-[330px] gap-[10px] lg:gap-[20px]"></div>
         </div>
       </div>
       <!--end trending-->
 
       <!--hottest-->
-      <div class="hottest w-full mt-[30px] pr-[15px]">
-        <div class="title text-[18px] font-bold"></div>
+      <div class="hottest w-full h-fit pr-[20px] lg:border-[1px] lg:border-gray-200 lg:py-[15px] lg:rounded-[15px] mt-[30px] lg:mt-[25px]">
+        <div class="title text-[18px] lg:text-[23px] font-bold"></div>
         <div class="w-full overflow-x-auto overflow-y-hidden hide-scrollbar mt-[12px]">
-          <div class="main w-max grid grid-rows-3 grid-flow-col auto-cols-[60vw] gap-[10px]"></div>
+          <div class="main w-max grid grid-rows-3 grid-flow-col auto-cols-[60vw] lg:auto-cols-[330px] gap-[10px] lg:gap-[20px]"></div>
         </div>
       </div>
       <!--end hottest-->
