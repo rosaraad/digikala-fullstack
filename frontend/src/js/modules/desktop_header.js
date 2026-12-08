@@ -13,7 +13,7 @@ const desktop_header = async () => {
 
         mainCategories.innerHTML = categories.map((item, index) => `
             <div
-                class="desktop-main-category flex items-center justify-between h-[58px] px-[15px] cursor-pointer text-[13px] font-bold text-zinc-700 hover:bg-white hover:text-[#E40238] transition-colors duration-200 ${index === 0 ? 'bg-white text-[#E40238]' : ''}"
+                class="desktop-main-category flex items-center justify-between h-14.5 px-3.75 cursor-pointer text-[13px] font-bold text-zinc-700 hover:bg-white hover:text-[#E40238] transition-colors duration-200 ${index === 0 ? 'bg-white text-[#E40238]' : ''}"
                 data-index="${index}">
                 <span>${item.title}</span>
             </div>
@@ -35,24 +35,24 @@ const desktop_header = async () => {
             const sortedColumns = Object.keys(columns).sort((a, b) => Number(a) - Number(b));
 
             subcategories.innerHTML = `
-                <div class="flex items-center justify-start mb-[25px]">
+                <div class="flex items-center justify-start mb-6.25">
                     <a href="${category.plp_url?.url || category.url?.url || '#'}"
                        class="text-[13px] font-bold text-sky-800 hover:text-[#E40238]">
                         همه محصولات ${category.title}
                     </a>
                 </div>
 
-                <div class="grid grid-cols-4 gap-x-[2%] gap-y-[15px] w-full">
+                <div class="grid grid-cols-4 gap-x-[2%] gap-y-3.75 w-full">
                     ${sortedColumns.map(columnNumber => `
-                        <div class="flex flex-col gap-y-[18px]">
+                        <div class="flex flex-col gap-y-4.5">
                             ${columns[columnNumber]
                                 .sort((a, b) => (a.row_number || 0) - (b.row_number || 0))
                                 .map(item => `
-                                    <div class="flex flex-col gap-y-[13px]">
+                                    <div class="flex flex-col gap-y-3.25">
 
                                         <a href="${item.url?.url || '#'}"
                                            class="text-[14px] font-extrabold text-zinc-800 hover:text-[#E40238]">
-                                            <span class="text-[#E40238] ml-[5px]">|</span>
+                                            <span class="text-[#E40238] ml-1.25">|</span>
                                             ${item.title}
                                         </a>
 

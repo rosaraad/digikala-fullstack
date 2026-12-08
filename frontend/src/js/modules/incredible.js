@@ -12,12 +12,12 @@ const incredible = async () => {
 
             return `
                 <a href="">
-                    <div class="item w-[130px] h-[230px] lg:w-[165px] lg:h-[280px] bg-white p-[8px] flex flex-col justify-between ${radius}">
-                        <img class="w-[115px] h-[115px] block mx-auto" src="${item.image.url}" alt="">
-                        <div class="title line-clamp-2 mt-[7px] text-[14px] lg:text-[17px]">${item.title}</div>
+                    <div class="item w-32.5 h-57.5 lg:w-41.25 lg:h-70 bg-white p-2 flex flex-col justify-between ${radius}">
+                        <img class="w-28.75 h-28.75 block mx-auto" src="${item.image.url}" alt="">
+                        <div class="title line-clamp-2 mt-1.75 text-[14px] lg:text-[17px]">${item.title}</div>
                         <div class="text-center">
-                            <div class="flex gap-x-[4px] mt-[5px] items-center text-[13px]">
-                                <div class="discount w-[37px] h-[17px] leading-[17px] p-[3px] font-bold rounded-full bg-[#D43232] text-white flex justify-center items-center">%<span>${item.price.exact_discount_percent}</span></div>
+                            <div class="flex gap-x-1 mt-1.25 items-center text-[13px]">
+                                <div class="discount w-9.25 h-4.25 leading-4.25 p-0.75 font-bold rounded-full bg-[#D43232] text-white flex justify-center items-center">%<span>${item.price.exact_discount_percent}</span></div>
                                 <div class="old text-gray-400 line-through">
                                 ${(Number(item.price.rrp_price) / 10).toLocaleString("fa-IR")}</div>
                             </div>

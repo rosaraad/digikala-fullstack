@@ -5,9 +5,9 @@ const category = async () => {
         const mb = res.map((item) => {
             return `
                 <a href="${item.link.url}">
-                    <div class="item w-[70px] h-[105px] lg:w-[105px] lg:h-[120px] rounded-full ">
-                        <div class="w-[70px] h-[70px] lg:w-[105px] lg:h-[100px]"><img src="${item.image.url}" alt="${item.title}"></div>
-                        <div class="text-[12px] text-center mt-[5px]">${item.title}</div>
+                    <div class="item w-17.5 h-26.25 lg:w-26.25 lg:h-30 rounded-full ">
+                        <div class="w-17.5 h-17.5 lg:w-26.25 lg:h-25"><img src="${item.image.url}" alt="${item.title}"></div>
+                        <div class="text-[12px] text-center mt-1.25">${item.title}</div>
                     </div>
                 </a>
             `

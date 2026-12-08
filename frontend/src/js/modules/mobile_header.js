@@ -4,11 +4,11 @@ const mobile_header = async () => {
         const res = await data.json()
         const mb = res.map((item) => {
             return `
-                <a href="" class="flex-1 min-w-[65px]">
+                <a href="" class="flex-1 min-w-16.25">
                     <div
-                        class="w-full h-[65px] flex flex-col justify-between rounded-[10px] bg-white hover:bg-[#E40238] hover:text-white transition-all duration-300 border border-gray-300 p-[6px]">
+                        class="w-full h-16.25 flex flex-col justify-between rounded-[10px] bg-white hover:bg-[#E40238] hover:text-white transition-all duration-300 border border-gray-300 p-1.5">
 
-                        <div class="flex items-center justify-center w-[32px] h-[32px] mx-auto">
+                        <div class="flex items-center justify-center w-8 h-8 mx-auto">
                             <img class="w-full h-full" src="${item.image}" alt="${item.alt}">
                         </div>
 

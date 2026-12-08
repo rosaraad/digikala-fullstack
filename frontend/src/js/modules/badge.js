@@ -10,14 +10,14 @@ const badge = async () => {
         const mb = visibleItems.map((item) => {
             return `
                 <a href="">
-                    <div class="w-[53px] text-center">
-                        <div class="w-[53px] h-[53px] mx-auto rounded-full overflow-hidden">
+                    <div class="w-[13.25 text-center">
+                        <div class="w-13.25 h-13.25 mx-auto rounded-full overflow-hidden">
                             <img class="w-full h-full object-cover"
                                 src="${item.image.url}"
                                 alt="${item.title}">
                         </div>
 
-                        <div class="w-[53px] h-[38px] mt-2 text-[12px] font-bold text-center whitespace-normal break-normal line-clamp-2">
+                        <div class="w-13.25 h-9.5 mt-2 text-[12px] font-bold text-center whitespace-normal break-normal line-clamp-2">
                             ${item.title}
                         </div>
                     </div>
@@ -27,11 +27,11 @@ const badge = async () => {
 
         if (isLargeScreen && res.length > 9) {
             mb.push(`
-                <button class="w-[53px] flex flex-col items-center justify-start">
-                    <div class="w-[53px] h-[53px] rounded-full bg-[#F0F0F1] flex items-center justify-center">
+                <button class="w-13.25 flex flex-col items-center justify-start">
+                    <div class="w-13.25 h-13.25 rounded-full bg-[#F0F0F1] flex items-center justify-center">
                         <span class="text-[22px]">...</span>
                     </div>
-                    <div class="w-[53px] h-[38px] mt-2 text-[12px] font-bold text-center">
+                    <div class="w-13.25 h-9.5 mt-2 text-[12px] font-bold text-center">
                         بیشتر
                     </div>
                 </button>

@@ -8,7 +8,7 @@ const slider = async () => {
 
         const mb = res.map((item) => {
             return `
-            <div class="w-[90%] lg:w-full h-[182px] lg:h-[400px] shrink-0 rounded-[10px] overflow-hidden">
+            <div class="w-[90%] lg:w-full h-45.5 lg:h-100 shrink-0 rounded-[10px] overflow-hidden">
                 <a href="${item.url.url}">
                     <img
                         class="w-full h-full object-cover"
