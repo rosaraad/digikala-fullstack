@@ -1,13 +1,14 @@
 # 🛍️ Digikala Full-Stack E-Commerce Website
 
-A full-stack clone of the [Digikala](https://www.digikala.com/) website, built with HTML, Tailwind CSS, JavaScript, and Node.js.
+A fully responsive, full-stack clone of the Digikala website, built with HTML, Tailwind CSS, JavaScript, and Node.js.
 
-This project consists of two main parts: **Frontend** and **Backend**.
+This project consists of two main parts: Frontend and Backend.
 
-- **Frontend:** Built with HTML, Tailwind CSS, and JavaScript. It handles the user interface and dynamically displays website content.
-- **Backend:** A Node.js server that provides data through REST API endpoints. The data is stored in JSON files and served to the frontend through API requests.
+Frontend: Built with HTML, Tailwind CSS, and JavaScript. It handles the user interface and dynamically displays website content.
 
-The frontend fetches data from the backend APIs and uses it to dynamically render different sections of the website.
+Backend: Built with Node.js using its built-in HTTP module. It runs a custom server that reads data from JSON files and provides it through HTTP API endpoints.
+
+The frontend uses JavaScript's Fetch API to retrieve data from the backend and dynamically render different sections of the website.
 
 ## 📸 Preview
 
@@ -48,7 +49,7 @@ cd backend
 npm run dev
 ```
 
-This starts the backend server and makes the API endpoints available to the frontend.
+This starts the backend server on port 3000.
 
 ### 2. Start Tailwind CSS
 
@@ -70,12 +71,12 @@ cd frontend
 npm run dev
 ```
 
-The frontend development server will start. Open the local URL displayed in the terminal to view the website.
+Open the local URL displayed in the terminal to view the website.
 
 **Note:** Keep all three terminal processes running while using the project.
 
-👩‍💻 Author
+## 👩‍💻 Author
 
-Rosa Raad
+**Rosa Raad**
 
-GitHub
+[GitHub](https://github.com/rosaraad)
