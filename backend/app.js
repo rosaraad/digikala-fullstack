@@ -22,7 +22,8 @@ const routes = [
     { url: "/products_9", key: "products_9" },
     { url: "/trending", key: "trending" },
     { url: "/hottest", key: "hottest" },
-    { url: "/mobile_header", key: "mobile_header" }
+    { url: "/mobile_header", key: "mobile_header" },
+    { url: "/desktop_header", key: "desktop_header" }
 ];
 
 const server = http.createServer((req, res) => {

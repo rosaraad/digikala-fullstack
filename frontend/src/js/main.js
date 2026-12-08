@@ -1,4 +1,5 @@
 import mobile_header from "./modules/mobile_header"
+import desktop_header from "./modules/desktop_header"
 import slider from "./modules/slider"
 import badge from "./modules/badge"
 import incredible from "./modules/incredible"
@@ -21,6 +22,7 @@ import hottest from "./modules/hottest"
 import trending from "./modules/trending"
 
 mobile_header()
+desktop_header()
 slider()
 badge()
 incredible()
@@ -41,3 +43,20 @@ category()
 brands()
 trending()
 hottest()
+
+
+const description = document.getElementById("description");
+const readMore = document.getElementById("readMore");
+const readLess = document.getElementById("readLess");
+
+readMore.addEventListener("click", () => {
+    description.classList.remove("line-clamp-4");
+    readMore.classList.add("hidden");
+    readLess.classList.remove("hidden");
+});
+
+readLess.addEventListener("click", () => {
+    description.classList.add("line-clamp-4");
+    readLess.classList.add("hidden");
+    readMore.classList.remove("hidden");
+});

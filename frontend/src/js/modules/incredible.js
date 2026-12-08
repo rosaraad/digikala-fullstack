@@ -2,10 +2,17 @@ const incredible = async () => {
     try {
         const data = await fetch("http://localhost:3000/incredible")
         const res = await data.json()
-        const mb = res.map((item) => {
+        const mb = res.map((item, index) => {
+
+            let radius = "";
+
+            if (index === 0) {
+                radius = "rounded-r-[10px]";
+            } 
+
             return `
                 <a href="">
-                    <div class="item w-[130px] h-[230px] lg:w-[165px] lg:h-[280px] bg-white p-[8px] flex flex-col justify-between">
+                    <div class="item w-[130px] h-[230px] lg:w-[165px] lg:h-[280px] bg-white p-[8px] flex flex-col justify-between ${radius}">
                         <img class="w-[115px] h-[115px] block mx-auto" src="${item.image.url}" alt="">
                         <div class="title line-clamp-2 mt-[7px] text-[14px] lg:text-[17px]">${item.title}</div>
                         <div class="text-center">

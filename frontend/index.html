@@ -8,10 +8,10 @@
   <link rel="stylesheet" href="./src/css/output.css">
 </head>
 
-<body class="w-screen bg-[#F2F3F5] font-yekan">
+<body class="w-screen font-yekan">
 
   <!--container-->
-  <div class="container w-full mx-auto pr-[8px]">
+  <div class="container w-full mx-auto pr-[8px] bg-[#F2F3F5] lg:bg-[#FFFFFF]">
 
     <!--header mobile-->
     <div class="header-mobile fixed z-[50] top-0 right-0 bg-[#F2F3F5] block lg:hidden w-full h-[172px] py-[8px]">
@@ -26,7 +26,7 @@
           </a>
         </div>
         <div
-          class="mobile-header-items mr-[58px] flex gap-x-[8px] items-center justify-between text-[11px] text-center font-bold">
+          class="mobile-header-items mr-[58px] flex flex-1 gap-x-[8px] items-center text-[11px] text-center font-bold">
         </div>
       </div>
       <div class="header-mid flex gap-x-[14px] mt-[12px] px-[10px]">
@@ -47,14 +47,91 @@
     </div>
     <!--end header mobile-->
 
+    <!--header desktop-->
+    <div class="header-desktop hidden lg:block w-full h-fit bg-[#FFFFFF] border-b-[1px] border-b-zinc-400">
+      <div class="header-top flex items-center justify-between py-[13px]">
+        <div class="header-top-right flex items-center gap-x-[20px]">
+          <img class="w-[200px]" src="./src/images/footer-1-img-logo.svg" alt="">
+          <div class="w-[500px] h-[45px] rounded-full bg-[#F0F0F1]"><input class="w-full h-full rounded-full pr-[20px]"
+              type="text" placeholder="جستجو"></div>
+        </div>
+        <div class="header-top-left flex items-center gap-x-[20px]">
+          <a href=""><img class="w-[22px]" src="./src/images/notification.png" alt=""></a>
+          <a href="">
+            <div
+              class="w-[130px] h-[40px] flex items-center justify-center rounded-[10px] border-[1px] border-zinc-300">
+              ورود | ثبت نام</div>
+          </a>
+          <a href=""><img class="w-[22px]" src="./src/images/cart.png" alt=""></a>
+        </div>
+      </div>
+      <div class="header-btm relative flex items-center justify-between">
+        <div class="header-menu py-[10px] flex items-center gap-x-[25px] text-[14px] text-zinc-500">
+          <div class="desktop-category-wrapper relative">
+            <div
+              class="desktop-header-menu-item desktop-category-trigger cursor-pointer text-[16px] font-extrabold text-zinc-700">
+              دسته بندی کالاها</div>
+            <div
+              class="desktop-mega-menu hidden absolute top-full right-0 z-[100] w-[80vw] max-w-[1224px] h-[80vh] bg-white shadow-lg border-t border-gray-200">
+              <div class="flex w-full h-full">
+                <div class="desktop-main-categories w-[20%] shrink-0 bg-[#F5F5F5] overflow-y-auto"></div>
+                <div class="desktop-subcategories w-[80%] min-w-0 p-[25px] overflow-y-auto overflow-x-hidden"></div>
+              </div>
+            </div>
+          </div>
+          <a href="">
+            <div class="desktop-header-menu-item transition-colors duration-200 hover:text-[#E40238]">شگفت انگیزها</div>
+          </a>
+          <a href="">
+            <div class="desktop-header-menu-item transition-colors duration-200 hover:text-[#E40238]">سوپرمارکت</div>
+          </a>
+          <a href="">
+            <div class="desktop-header-menu-item transition-colors duration-200 hover:text-[#E40238]">طلا و نقره دیجیتال
+            </div>
+          </a>
+          <a href="">
+            <div class="desktop-header-menu-item transition-colors duration-200 hover:text-[#E40238]">پرفروش ترین ها
+            </div>
+          </a>
+          <a href="">
+            <div class="desktop-header-menu-item transition-colors duration-200 hover:text-[#E40238]">دیجی استایل</div>
+          </a>
+          <a href="">
+            <div class="desktop-header-menu-item transition-colors duration-200 hover:text-[#E40238]">در دیجی کالا
+              بفروشید!</div>
+          </a>
+          <div
+            class="desktop-header-menu-underline absolute bottom-0 right-0 h-[2px] w-0 bg-[#E40238] transition-all duration-300 ease-in-out">
+          </div>
+        </div>
+        <div class="header-btm-left"></div>
+      </div>
+    </div>
+    <!--end header desktop-->
+
     <!--slider-->
-    <div
-      class="slider mt-[180px] w-full max-w-full h-[182px] flex justify-center items-center gap-x-[8px] overflow-hidden">
+    <div class="slider relative mt-[180px] lg:mt-0 w-full h-[182px] lg:h-[400px] overflow-hidden">
+
+      <div class="slider-wrapper flex items-center h-full gap-x-[8px] transition-transform duration-700 ease-in-out">
+      </div>
+
+      <!-- Previous Button -->
+      <button
+        class="slider-prev lg:block hidden absolute left-[5%] lg:left-[20px] top-1/2 -translate-y-1/2 z-10 w-[30px] h-[30px] lg:w-[40px] lg:h-[40px] rounded-full bg-gray-300/80 flex items-center justify-center cursor-pointer">
+        ❯
+      </button>
+
+      <!-- Next Button -->
+      <button
+        class="slider-next lg:block hidden absolute right-[5%] lg:right-[20px] top-1/2 -translate-y-1/2 z-10 w-[30px] h-[30px] lg:w-[40px] lg:h-[40px] rounded-full bg-gray-300/80 flex items-center justify-center cursor-pointer">
+        ❮
+      </button>
+
     </div>
     <!--end slider-->
 
     <!--main-->
-    <div class="main pb-[65px] mt-[13px] w-full h-fit bg-white rounded-[15px]">
+    <div class="main pb-[65px] lg:pb-0 mt-[13px] w-full h-fit bg-white rounded-[15px]">
 
       <!--badge-->
       <div
@@ -63,22 +140,31 @@
       <!--end badge-->
 
       <!--incredible-->
-      <div class="incredible flex flex-col justify-between w-full h-[300px] lg:h-[320px] py-[16px] pl-0 bg-[#D22C4E] lg:rounded-[14px]">
+      <div
+        class="incredible flex flex-col justify-between w-full h-[300px] lg:h-[320px] py-[16px] pl-0 bg-[#D22C4E] lg:rounded-[14px]">
         <div class="inc-top lg:hidden flex items-center justify-between pr-[20px]">
           <div class="flex gap-x-[10px]">
             <img class="w-[25px] h-[25px]" src="./src/images/incred-2.svg" alt="">
             <img class="w-[108px]" src="./src/images/incred-1.svg" alt="">
           </div>
           <a href="">
-            <div class="text-white text-[14px]">همه</div>
+            <div class="text-white text-[14px] pl-[20px]">همه</div>
           </a>
         </div>
-        <div class="inc-btm flex gap-x-[2px] lg:gap-x-[4px] overflow-x-auto pl-[16px] overflow-y-hidden hide-scrollbar">
-          <div class="inc-btm-first-item hidden lg:w-[165px] lg:h-[280px] bg-[#D22C4E] shrink-0 flex items-center justify-center">
-            
+        <div
+          class="inc-btm relative flex gap-x-[2px] lg:gap-x-[4px] overflow-x-auto pl-[16px] overflow-y-hidden hide-scrollbar">
+          <div
+            class="inc-btm-first-item hidden lg:flex lg:flex-col lg:justify-center lg:items-center lg:gap-[30px] lg:w-[165px] lg:h-[280px] sticky right-0 shrink-0 z-10 bg-[#D22C4E]">
+            <div class="w-[60px]">
+              <img class="block" src="./src/images/incred-2.svg" alt="">
+            </div>
+            <div class="w-[120px]">
+              <img class="block" src="./src/images/incred-1.svg" alt="">
+            </div>
           </div>
-          <div class="inc-btm-items flex gap-x-[2px] lg:gap-x-[4px] pr-[16px]"></div>
-          <div class="inc-btm-last-item w-[130px] h-[230px] lg:w-[165px] lg:h-[280px] bg-white shrink-0 flex items-center justify-center">
+          <div class="inc-btm-items flex gap-x-[2px] lg:gap-x-[4px] pr-[16px] lg:pr-0"></div>
+          <div
+            class="inc-btm-last-item w-[130px] h-[230px] lg:w-[165px] lg:h-[280px] rounded-l-[10px] bg-white shrink-0 flex items-center justify-center">
             <a href="">
               <div class="w-fit h-fit">
                 <div class="w-[40px] h-[40px] border-[1px] rounded-full mx-auto flex items-center justify-center">←
@@ -94,12 +180,12 @@
 
       <!--banner_1-->
       <div
-        class="banner_1 w-full h-fit mx-auto p-[15px] grid grid-cols-2 grid-rows-2 lg:grid-cols-4 lg:grid-rows-1 gap-[10px] items-center justify-evenly">
+        class="banner_1 w-full h-fit mx-auto p-[15px] lg:px-0 grid grid-cols-2 grid-rows-2 lg:grid-cols-4 lg:grid-rows-1 gap-[10px] items-center justify-evenly">
       </div>
       <!--end banner_1-->
 
       <!--products_1-->
-      <div class="products_1 w-full h-[425px] p-[15px] lg:text-[23px] bg-[#FFF9E5]">
+      <div class="products_1 w-full h-[425px] p-[15px] lg:text-[23px] bg-[#FFF9E5] lg:rounded-[15px]">
         <div class="top">۳ ساعته تحویل بگیر!</div>
         <div
           class="mid w-full h-fit bg-[#FFECD2] rounded-[5px] mt-[12px] p-[15px] text-[13px] lg:text-[16px] flex justify-between">
@@ -112,133 +198,171 @@
 
       <!--banner_2-->
       <div
-        class="banner_2 w-full h-fit mx-auto p-[15px] grid grid-cols-2 grid-rows-2 lg:grid-cols-4 lg:grid-rows-1 gap-[10px] items-center justify-evenly">
+        class="banner_2 w-full h-fit mx-auto p-[15px] lg:px-0 grid grid-cols-2 grid-rows-2 lg:grid-cols-4 lg:grid-rows-1 gap-[10px] items-center justify-evenly">
       </div>
       <!--end banner_2-->
 
       <!--products_2-->
-      <div class="products_2 w-full h-fit pr-[20px] mt-[15px] lg:border-[1px] lg:border-gray-200 lg:py-[15px] lg:rounded-[15px]">
+      <div
+        class="products_2 w-full h-fit pr-[20px] mt-[15px] lg:border-[1px] lg:border-gray-200 lg:p-[20px] pl-0! lg:rounded-[15px]">
         <div class="top">
           <div class="flex items-center justify-between">
             <div class="title text-[18px] lg:text-[23px] font-bold"></div>
             <a href="">
-              <div class="text-[14px] pl-[15px]">همه</div>
+              <div class="block lg:hidden text-[14px] ml-[15px]">همه</div>
+              <div class="hidden lg:block text-[15px] ml-[30px] bg-zinc-100 px-[8px] py-[6px] rounded-[10px]">مشاهده همه
+              </div>
             </a>
           </div>
           <div class="desc text-gray-600 text-[14px] lg:text-[16px]"></div>
         </div>
-        <div class="btm flex gap-x-[15px] overflow-x-auto overflow-y-hidden hide-scrollbar mt-[12px]"></div>
+        <div
+          class="btm lg:pr-[2px] lg:pl-[20px] flex gap-x-[15px] overflow-x-auto overflow-y-hidden hide-scrollbar mt-[12px]">
+        </div>
       </div>
       <!--end products_2-->
 
       <!--category-->
-      <div class="category w-full h-[240px] lg:h-[300px] px-[15px] mt-[15px] lg:mt-[30px] flex flex-col flex-wrap justify-between gap-x-[17px] gap-x-[30px] overflow-x-auto overflow-y-hidden hide-scrollbar"></div>
+      <div
+        class="category w-full h-[240px] lg:h-[300px] px-[15px] mt-[15px] lg:mt-[30px] flex flex-col flex-wrap justify-between gap-x-[17px] gap-x-[30px] overflow-x-auto overflow-y-hidden hide-scrollbar">
+      </div>
       <!--end category-->
 
       <!--banner_3-->
       <div
-        class="banner_3 w-full h-fit mx-auto p-[15px] grid grid-cols-1 grid-rows-2 lg:grid-cols-2 lg:grid-rows-1 gap-[10px] items-center justify-evenly mt-[15px]">
+        class="banner_3 w-full h-fit mx-auto p-[15px] lg:px-0 grid grid-cols-1 grid-rows-2 lg:grid-cols-2 lg:grid-rows-1 gap-[10px] items-center justify-evenly mt-[15px]">
       </div>
       <!--end banner_3-->
 
       <!--products_3-->
-      <div class="products_3 w-full h-fit pr-[20px] mt-[15px] lg:border-[1px] lg:border-gray-200 lg:py-[15px] lg:rounded-[15px]">
+      <div
+        class="products_3 w-full h-fit pr-[20px] mt-[15px] lg:border-[1px] lg:border-gray-200 lg:p-[20px] pl-0! lg:rounded-[15px]">
         <div class="top">
           <div class="flex items-center justify-between">
             <div class="title text-[18px] lg:text-[23px] font-bold"></div>
             <a href="">
-              <div class="text-[14px] pl-[15px]">همه</div>
+              <div class="block lg:hidden text-[14px] ml-[15px]">همه</div>
+              <div class="hidden lg:block text-[15px] ml-[30px] bg-zinc-100 px-[8px] py-[6px] rounded-[10px]">مشاهده همه
+              </div>
             </a>
           </div>
           <div class="desc text-gray-600 text-[14px] lg:text-[17px]"></div>
         </div>
-        <div class="btm flex gap-x-[15px] overflow-x-auto overflow-y-hidden hide-scrollbar mt-[12px]"></div>
-      </div> 
+        <div
+          class="btm lg:pr-[2px] lg:pl-[20px] flex gap-x-[15px] overflow-x-auto overflow-y-hidden hide-scrollbar mt-[12px]">
+        </div>
+      </div>
       <!--end products_3-->
 
       <!--products_4-->
-      <div class="products_4 w-full h-fit pr-[20px] mt-[15px] lg:border-[1px] lg:border-gray-200 lg:py-[15px] lg:rounded-[15px] lg:mt-[20px]">
+      <div
+        class="products_4 w-full h-fit pr-[20px] mt-[15px] lg:border-[1px] lg:border-gray-200 lg:p-[20px] pl-0! lg:rounded-[15px] lg:mt-[20px]">
         <div class="top">
           <div class="flex items-center justify-between">
             <div class="title text-[18px] lg:text-[23px] font-bold"></div>
             <a href="">
-              <div class="text-[14px] pl-[15px]">همه</div>
+              <div class="block lg:hidden text-[14px] ml-[15px]">همه</div>
+              <div class="hidden lg:block text-[15px] ml-[30px] bg-zinc-100 px-[8px] py-[6px] rounded-[10px]">مشاهده همه
+              </div>
             </a>
           </div>
           <div class="desc text-gray-600 text-[14px] lg:text-[17px]"></div>
         </div>
-        <div class="btm flex gap-x-[15px] overflow-x-auto overflow-y-hidden hide-scrollbar mt-[12px]"></div>
+        <div
+          class="btm lg:pr-[2px] lg:pl-[20px] flex gap-x-[15px] overflow-x-auto overflow-y-hidden hide-scrollbar mt-[12px]">
+        </div>
       </div>
       <!--end products_4-->
 
       <!--banner_4-->
       <div
-        class="banner_4 w-full h-fit mx-auto p-[15px] grid grid-cols-1 grid-rows-2 lg:grid-cols-2 lg:grid-rows-1 gap-[10px] items-center justify-evenly mt-[15px]">
+        class="banner_4 w-full h-fit mx-auto p-[15px] lg:px-0 grid grid-cols-1 grid-rows-2 lg:grid-cols-2 lg:grid-rows-1 gap-[10px] items-center justify-evenly mt-[15px]">
       </div>
       <!--end banner_4-->
 
       <!--products_5-->
-      <div class="products_5 w-full w-full h-fit pr-[20px] mt-[15px] lg:border-[1px] lg:border-gray-200 lg:py-[15px] lg:rounded-[15px]">
+      <div
+        class="products_5 w-full w-full h-fit pr-[20px] mt-[15px] lg:border-[1px] lg:border-gray-200 lg:p-[20px] pl-0! lg:rounded-[15px]">
         <div class="top">
           <div class="flex items-center justify-between">
             <div class="title text-[18px] lg:text-[23px] font-bold"></div>
             <a href="">
-              <div class="text-[14px] pl-[15px]">همه</div>
+              <div class="block lg:hidden text-[14px] ml-[15px]">همه</div>
+              <div class="hidden lg:block text-[15px] ml-[30px] bg-zinc-100 px-[8px] py-[6px] rounded-[10px]">مشاهده همه
+              </div>
             </a>
           </div>
           <div class="desc text-gray-600 text-[14px] lg:text-[17px]"></div>
         </div>
-        <div class="btm flex gap-x-[15px] overflow-x-auto overflow-y-hidden hide-scrollbar mt-[12px]"></div>
+        <div
+          class="btm lg:pr-[2px] lg:pl-[20px] flex gap-x-[15px] overflow-x-auto overflow-y-hidden hide-scrollbar mt-[12px]">
+        </div>
       </div>
       <!--end products_5-->
 
       <!--products_6-->
-      <div class="products_6 w-full h-fit pr-[20px] mt-[15px] lg:border-[1px] lg:border-gray-200 lg:py-[15px] lg:rounded-[15px] lg:mt-[20px]">
+      <div
+        class="products_6 w-full h-fit pr-[20px] mt-[15px] lg:border-[1px] lg:border-gray-200 lg:p-[20px] pl-0! lg:rounded-[15px] lg:mt-[20px]">
         <div class="top">
           <div class="flex items-center justify-between">
             <div class="title text-[18px] lg:text-[23px] font-bold"></div>
             <a href="">
-              <div class="text-[14px] pl-[15px]">همه</div>
+              <div class="block lg:hidden text-[14px] ml-[15px]">همه</div>
+              <div class="hidden lg:block text-[15px] ml-[30px] bg-zinc-100 px-[8px] py-[6px] rounded-[10px]">مشاهده همه
+              </div>
             </a>
           </div>
           <div class="desc text-gray-600 text-[14px] lg:text-[17px]"></div>
         </div>
-        <div class="btm flex gap-x-[15px] overflow-x-auto overflow-y-hidden hide-scrollbar mt-[12px]"></div>
+        <div
+          class="btm lg:pr-[2px] lg:pl-[20px] flex gap-x-[15px] overflow-x-auto overflow-y-hidden hide-scrollbar mt-[12px]">
+        </div>
       </div>
       <!--end products_6-->
 
       <!--products_7-->
-      <div class="products_7 w-full h-fit pr-[20px] mt-[15px] lg:border-[1px] lg:border-gray-200 lg:py-[15px] lg:rounded-[15px] lg:mt-[20px]">
+      <div
+        class="products_7 w-full h-fit pr-[20px] mt-[15px] lg:border-[1px] lg:border-gray-200 lg:p-[20px] pl-0! lg:rounded-[15px] lg:mt-[20px]">
         <div class="top">
           <div class="flex items-center justify-between">
             <div class="title text-[18px] lg:text-[23px] font-bold"></div>
             <a href="">
-              <div class="text-[14px] pl-[15px]">همه</div>
+              <div class="block lg:hidden text-[14px] ml-[15px]">همه</div>
+              <div class="hidden lg:block text-[15px] ml-[30px] bg-zinc-100 px-[8px] py-[6px] rounded-[10px]">مشاهده همه
+              </div>
             </a>
           </div>
           <div class="desc text-gray-600 text-[14px] lg:text-[17px]"></div>
         </div>
-        <div class="btm flex gap-x-[15px] overflow-x-auto overflow-y-hidden hide-scrollbar mt-[12px]"></div>
+        <div
+          class="btm lg:pr-[2px] lg:pl-[20px] flex gap-x-[15px] overflow-x-auto overflow-y-hidden hide-scrollbar mt-[12px]">
+        </div>
       </div>
       <!--end products_7-->
 
       <!--products_8-->
-      <div class="products_8 w-full w-full h-fit pr-[20px] mt-[15px] lg:border-[1px] lg:border-gray-200 lg:py-[15px] lg:rounded-[15px] lg:mt-[20px]">
+      <div
+        class="products_8 w-full w-full h-fit pr-[20px] mt-[15px] lg:border-[1px] lg:border-gray-200 lg:p-[20px] pl-0! lg:rounded-[15px] lg:mt-[20px]">
         <div class="top">
           <div class="flex items-center justify-between">
             <div class="title text-[18px] lg:text-[23px] font-bold"></div>
             <a href="">
-              <div class="text-[14px] pl-[15px]">همه</div>
+              <div class="block lg:hidden text-[14px] ml-[15px]">همه</div>
+              <div class="hidden lg:block text-[15px] ml-[30px] bg-zinc-100 px-[8px] py-[6px] rounded-[10px]">مشاهده همه
+              </div>
             </a>
           </div>
           <div class="desc text-gray-600 text-[14px] lg:text-[17px]"></div>
         </div>
-        <div class="btm flex gap-x-[15px] overflow-x-auto pl-[16px] overflow-y-hidden hide-scrollbar mt-[12px]"></div>
+        <div
+          class="btm lg:pr-[2px] lg:pl-[20px] flex gap-x-[15px] overflow-x-auto pl-[16px] overflow-y-hidden hide-scrollbar mt-[12px]">
+        </div>
       </div>
       <!--end products_8-->
 
       <!--brands-->
-      <div class="brands w-full h-fit pr-[15px] mt-[15px] lg:mt-[20px] lg:border-[1px] lg:border-gray-200 lg:py-[15px] lg:rounded-[15px]">
+      <div
+        class="brands w-full h-fit pr-[15px] mt-[15px] lg:mt-[20px] lg:border-[1px] lg:border-gray-200 lg:p-[20px] pl-0! lg:rounded-[15px]">
         <div class="title text-[18px] lg:text-[23px] font-bold">محبوب‌ترین برندها</div>
         <div
           class="main flex gap-x-[12px] items-center justify-between overflow-x-auto overflow-y-hidden hide-scrollbar mt-[10px]">
@@ -247,34 +371,45 @@
       <!--end brands-->
 
       <!--products_9-->
-      <div class="products_9 w-full h-fit pr-[20px] mt-[15px] lg:border-[1px] lg:border-gray-200 lg:py-[15px] lg:rounded-[15px] lg:mt-[20px]">
+      <div
+        class="products_9 w-full h-fit pr-[20px] mt-[15px] lg:border-[1px] lg:border-gray-200 lg:py-[15px] lg:rounded-[15px] lg:mt-[20px]">
         <div class="top">
           <div class="flex items-center justify-between">
             <div class="title text-[18px] lg:text-[23px] font-bold"></div>
             <a href="">
-              <div class="text-[14px] pl-[15px]">همه</div>
+              <div class="block lg:hidden text-[14px] ml-[15px]">همه</div>
+              <div class="hidden lg:block text-[15px] ml-[30px] bg-zinc-100 px-[8px] py-[6px] rounded-[10px]">مشاهده همه
+              </div>
             </a>
           </div>
           <div class="desc text-gray-600 text-[14px] lg:text-[17px]"></div>
         </div>
-        <div class="btm flex gap-x-[15px] overflow-x-auto overflow-y-hidden hide-scrollbar mt-[12px]"></div>
+        <div
+          class="btm lg:pr-[2px] lg:pl-[20px] flex gap-x-[15px] overflow-x-auto overflow-y-hidden hide-scrollbar mt-[12px]">
+        </div>
       </div>
       <!--end products_9-->
 
       <!--trending-->
-      <div class="trending w-full h-fit pr-[20px] mt-[15px] lg:border-[1px] lg:border-gray-200 lg:py-[15px] lg:rounded-[15px] lg:mt-[25px]">
+      <div
+        class="trending w-full h-fit pr-[20px] mt-[15px] lg:border-[1px] lg:border-gray-200 lg:py-[15px] lg:rounded-[15px] lg:mt-[25px]">
         <div class="title text-[18px] lg:text-[23px] font-bold"></div>
         <div class="w-full overflow-x-auto overflow-y-hidden hide-scrollbar mt-[12px]">
-          <div class="main w-max grid grid-rows-3 grid-flow-col auto-cols-[60vw] lg:auto-cols-[330px] gap-[10px] lg:gap-[20px]"></div>
+          <div
+            class="main w-max grid grid-rows-3 grid-flow-col auto-cols-[60vw] lg:auto-cols-[330px] gap-[10px] lg:gap-[20px]">
+          </div>
         </div>
       </div>
       <!--end trending-->
 
       <!--hottest-->
-      <div class="hottest w-full h-fit pr-[20px] lg:border-[1px] lg:border-gray-200 lg:py-[15px] lg:rounded-[15px] mt-[30px] lg:mt-[25px]">
+      <div
+        class="hottest w-full h-fit pr-[20px] lg:border-[1px] lg:border-gray-200 lg:py-[15px] lg:rounded-[15px] mt-[30px] lg:mt-[25px]">
         <div class="title text-[18px] lg:text-[23px] font-bold"></div>
         <div class="w-full overflow-x-auto overflow-y-hidden hide-scrollbar mt-[12px]">
-          <div class="main w-max grid grid-rows-3 grid-flow-col auto-cols-[60vw] lg:auto-cols-[330px] gap-[10px] lg:gap-[20px]"></div>
+          <div
+            class="main w-max grid grid-rows-3 grid-flow-col auto-cols-[60vw] lg:auto-cols-[330px] gap-[10px] lg:gap-[20px]">
+          </div>
         </div>
       </div>
       <!--end hottest-->
@@ -410,48 +545,621 @@
       </div>
       <!--end footer-mobile-->
 
-    </div>
-    <!--end main-->
-
-    <!--dock mobile-->
-    <div
-      class="dock-mobile w-fit h-fit block lg:hidden fixed z-1000 bottom-5 right-1/2 translate-x-1/2 flex items-center gap-x-[10px]">
+      <!--footer-desktop-->
       <div
-        class="dock-right w-[270px] h-[55px] bg-white shadow-[0_0_15px_rgba(0,0,0,0.2)] rounded-full flex items-center justify-evenly">
-        <div
-          class="w-[50px] h-[50px] hover:bg-gray-100 rounded-full flex items-center justify-center cursor-pointer transition-all duration-300">
-          <img class="w-[20px] h-[20px]" src="./src/images/home.png" alt="">
+        class="footer-desktop hidden lg:block w-full w-max-[1635px] h-fit px-[15px] pt-[40px] border-t-[1px] border-t-zinc-200 mt-[25px]">
+
+        <!--line 1-->
+        <div class="line-1 flex items-center justify-between">
+          <div><img class="w-[180px]" src="./src/images/footer-1-img-logo.svg" alt=""></div>
+          <a href=".header-desktop">
+            <div class="w-fit px-[15px] py-[7px] border-[1px] border-zinc-300 text-zinc-400 rounded-[12px]">بازگشت به
+              بالا</div>
+          </a>
         </div>
-        <div
-          class="w-[50px] h-[50px] hover:bg-gray-100 rounded-full flex items-center justify-center cursor-pointer transition-all duration-300">
-          <img class="w-[20px] h-[20px]" src="./src/images/application.png" alt="">
+        <!--end line 1-->
+
+        <!--line 2-->
+        <div class="line-2 flex item-center text-right gap-x-[10px] mt-[20px] text-[13px]">
+          <div>تلفن پشتیبانی ۶۱۹۳۰۰۰۰ - ۰۲۱</div>
+          <div>|</div>
+          <div>۰۲۱-۹۱۰۰۰۱۰۰</div>
+          <div>|</div>
+          <div>۷ روز هفته، ۲۴ ساعته پاسخگوی شما هستیم</div>
         </div>
-        <div
-          class="w-[50px] h-[50px] hover:bg-gray-100 rounded-full flex items-center justify-center cursor-pointer transition-all duration-300">
-          <img class="w-[20px] h-[20px]" src="./src/images/cart.png" alt="">
+        <!--end line 2-->
+
+        <!--line 3-->
+        <div class="line-3 flex justify-between mt-[40px] text-[13px]">
+          <div class="item w-fit">
+            <img class="w-[60px] h-[60px] block mx-auto" src="./src/images/footer-3-img-1.svg" alt="">
+            <div class="text-center">امکان تحویل اکسپرس</div>
+          </div>
+          <div class="item w-fit">
+            <img class="w-[60px] h-[60px] block mx-auto" src="./src/images/footer-3-img-2.svg" alt="">
+            <div class="text-center">امکان پرداخت در محل</div>
+          </div>
+          <div class="item w-fit">
+            <img class="w-[60px] h-[60px] block mx-auto" src="./src/images/footer-3-img-3.svg" alt="">
+            <div class="text-center">۷ روز هفته، ۲۴ ساعته</div>
+          </div>
+          <div class="item w-fit">
+            <img class="w-[60px] h-[60px] block mx-auto" src="./src/images/footer-3-img-4.svg" alt="">
+            <div class="text-center">هفت روز ضمانت بازگشت کالا</div>
+          </div>
+          <div class="item w-fit">
+            <img class="w-[60px] h-[60px] block mx-auto" src="./src/images/footer-3-img-5.svg" alt="">
+            <div class="text-center">ضمانت اصل بودن کالا</div>
+          </div>
         </div>
-        <div
-          class="w-[50px] h-[50px] hover:bg-gray-100 rounded-full flex items-center justify-center cursor-pointer transition-all duration-300">
-          <img class="w-[20px] h-[20px]" src="./src/images/chat-bubble.png" alt="">
+        <!--line 3-->
+
+        <!--line 4-->
+        <div class="line-4 flex justify-between mt-[40px]">
+          <!--ba digikala-->
+          <div class="column">
+            <div class="text-[18px] mb-[15px]">
+              با دیجی کالا
+            </div>
+            <div class="text-[16px] font-normal text-gray-500 flex flex-col gap-[12px]">
+              <a href="https://about.digikala.com/newsroom/">
+                <div>اتاق خبر دیجی‌کالا</div>
+              </a>
+              <a href="https://www.digikala.com/landings/seller-introduction/">
+                <div>فروش در دیجی‌کالا</div>
+              </a>
+              <a href="https://careers.digikala.com/">
+                <div>فرصت‌های شغلی</div>
+              </a>
+              <a href="https://digikalagroup-rac.com/portal/go/External-cases">
+                <div>گزارش تخلف در دیجی‌کالا</div>
+              </a>
+              <a href="https://www.digikala.com/page/contact-us/">
+                <div>تماس با دیجی‌کالا</div>
+              </a>
+              <a href="https://about.digikala.com/">
+                <div>درباره دیجی‌کالا</div>
+              </a>
+              <a href="https://www.google.com/preferences/favorites?q=https://www.digikala.com">
+                <div>افزودن به منابع ترجیحی گوگل</div>
+              </a>
+            </div>
+          </div>
+          <!--end ba digikala-->
+
+          <!--moshtarian-->
+          <div class="column">
+            <div class="text-[18px] mb-[15px]">
+              خدمات مشتریان
+            </div>
+            <div class="text-[16px] font-normal text-gray-500 flex flex-col gap-[12px]">
+              <a href="https://www.digikala.com/faq/">
+                <div>پاسخ به پرسش‌های متداول</div>
+              </a>
+              <a href="https://www.digikala.com/faq/question/83/">
+                <div>رویه‌های بازگرداندن کالا</div>
+              </a>
+              <a href="https://www.digikala.com/page/terms/">
+                <div>شرایط استفاده</div>
+              </a>
+              <a href="https://www.digikala.com/page/privacy/">
+                <div>حریم خصوصی</div>
+              </a>
+              <a href="https://www.digikala.com/page/bug-report/">
+                <div>گزارش باگ</div>
+              </a>
+            </div>
+          </div>
+          <!--end moshtarian-->
+
+          <!--ranhama-->
+          <div class="column">
+            <div class="text-[18px] mb-[15px]">
+              راهنمای خرید از دیجی کالا
+            </div>
+            <div class="text-[16px] font-normal text-gray-500 flex flex-col gap-[12px]">
+              <a href="https://www.digikala.com/faq/question/649/">
+                <div>نحوه ثبت سفارش</div>
+              </a>
+              <a href="https://www.digikala.com/faq/question/79/">
+                <div>رویه ارسال سفارش</div>
+              </a>
+              <a href="https://www.digikala.com/faq/question/81/">
+                <div>شیوه‌های پرداخت</div>
+              </a>
+            </div>
+          </div>
+          <!--end ranhama-->
+
+          <!--hamrah-->
+          <div class="column">
+            <div class="text-[18px] mb-[10px]">
+              همراه ما باشید!
+            </div>
+            <div class="w-[335px] h-fit flex justify-between items-center">
+              <a href=""><img class="w-[50px] h-[50px]" src="./src/images/instagram.svg" alt=""></a>
+              <a href=""><img class="w-[30px] h-[30px]" src="./src/images/x.png" alt=""></a>
+              <a href=""><img class="w-[40px] h-[40px]" src="./src/images/linkedin.svg" alt=""></a>
+              <a href=""><img class="w-[30px] h-[30px]" src="./src/images/aparat.svg" alt=""></a>
+              <a href=""><img class="w-[30px] h-[30px]" src="./src/images/bale.svg" alt=""></a>
+            </div>
+            <div class="mt-[25px] text-[18px]">با ثبت ایمیل، از جدید‌ترین تخفیف‌ها با‌خبر شوید</div>
+            <div class="flex justify-between items-center mt-[20px]">
+              <div class="w-[270px] h-[45px] rounded-[8px] overflow-hidden">
+                <input class="w-full h-full rounded-[8px] bg-[#F0F0F1] pr-[10px] text-gray-500" type="text"
+                  placeholder="ایمیل شما">
+              </div>
+              <div
+                class="w-[55px] h-[45px] rounded-[8px] leading-[45px] text-center text-white bg-[#E0E0E2] hover:bg-[#a3a3a7] cursor-pointer">
+                ثبت</div>
+            </div>
+          </div>
+          <!--end hamrah-->
+
         </div>
+        <!--end line 4-->
+
+        <!--line 5-->
         <div
-          class="w-[50px] h-[50px] hover:bg-gray-100 rounded-full flex items-center justify-center cursor-pointer transition-all duration-300">
-          <img class="w-[20px] h-[20px]" src="./src/images/user.png" alt="">
+          class="line-5 w-full h-[75px] flex justify-between items-center px-[15px] bg-[#3C4B6D] rounded-[10px] mt-[40px]">
+          <div class="flex items-center gap-x-[15px]">
+            <img class="w-[45px]" src="./src/images/footer-5-img-logo.png" alt="">
+            <div class="text-white text-[25px]">دانلود اپلیکیشن دیجی کالا</div>
+          </div>
+          <div class="flex gap-x-[15px]">
+            <img src="./src/images/footer-5-img-bazaar.svg" alt="">
+            <img src="./src/images/footer-5-img-myket.svg" alt="">
+            <img src="./src/images/footer-5-img-sibapp.svg" alt="">
+            <img src="./src/images/footer-5-img-more.svg" alt="">
+            <div class="w-[50px] h-[45px] bg-[#FFFFFF] rounded-[10px] flex items-center justify-center">
+              <img class="w-full h-full" src="./src/images/footer-5-img-more.svg" alt="">
+            </div>
+            <div></div>
+          </div>
         </div>
+        <!--end line 5--->
+
+        <!--line 6-->
+        <div class="line-6 flex gap-x-[50px] mt-[40px] py-[40px] border-y-[1px] border-y-zinc-200">
+          <div class="w-full text-justify">
+
+            <div id="description" class="line-clamp-4 text-sm leading-8 text-zinc-500">
+
+              <h2 class="text-[23px] font-bold mb-4 text-zinc-600">
+                دیجی کالا؛ بزرگترین فروشگاه اینترنتی ایران
+              </h2>
+
+              <p>
+                دیجی کالا سال‌ها است که به انتخاب اول بسیاری از خریداران اینترنتی تبدیل شده است. دیجی کالا به عنوان
+                بزرگ‌ترین و معتبرترین فروشگاه آنلاین ایران، شناخته‌شده‌ترین فروشگاه نیز محسوب می‌شود. این فروشگاه آنلاین
+                نه‌تنها گسترده‌ترین تنوع کالا را در دسته‌بندی‌های مختلف ارائه می‌دهد، بلکه با خدمات بی‌نظیر، ارسال سریع،
+                ضمانت اصل بودن کالا و پشتیبانی حرفه‌ای، استاندارد جدیدی در خرید اینترنتی ایران تعریف کرده است. این
+                فروشگاه با سال‌ها تجربه و اعتماد مشتریان، کامل‌ترین و بهترین گزینه برای خرید آنلاین در ایران محسوب
+                می‌شود. این روزها <a href="https://bazaar.digify.shop/" class="text-cyan-600">بازار دیجی کالا</a> حتی
+                فرصت خرید آسان از فروشگاه های اینستاگرامی را در اختیار شما قرار داده است و اگر هم خرید حضوری را ترجیح
+                می‌دهید <a href="https://www.digikala.com/landing/dkstores_general/" class="text-cyan-600">فروشگاه حضوری
+                  دیجی کالا</a> هر روز بر تعداد شعب خود می‌افزاید.
+              </p>
+
+              <h2 class="text-lg font-bold mt-6 mb-3">ویژگی های مهم دیجی کالا</h2>
+
+              <p>
+                یکی از ویژگی‌های مهم در خرید از دیجی کالا، تنوع بی‌نظیر محصولات است. این فروشگاه اینترنتی طیف وسیعی از
+                کالاها را در دسته‌های مختلف از جمله لوازم دیجیتال، لوازم خانگی، مد و پوشاک، لوازم آرایشی و بهداشتی،
+                محصولات سلامت و زیبایی، و بسیاری از محصولات دیگر ارائه می‌دهد. به عنوان مثال، اگر به دنبال خرید یا بررسی
+                <a href="https://www.digikala.com/search/category-mobile-phone/" class="text-cyan-600">قیمت گوشی</a>
+                باشید، دیجی کالا مجموعه‌ای از بهترین گوشی‌ها از برندهای معتبر اپل و سامسونگ مانند <a
+                  href="https://www.digikala.com/tags/iphone-17/" class="text-cyan-600">آیفون ۱۷</a>، <a
+                  href="https://www.digikala.com/tags/samsung-s25/" class="text-cyan-600">گوشی S25</a>، گوشی‌های مختلف
+                از برند شیائومی مانند <a href="https://www.digikala.com/product/dkp-17580036/"
+                  class="text-cyan-600">شیائومی نوت ۱۴</a> و بسیاری از برندهای دیگر را در اختیار شما قرار می‌دهد. همچنین
+                برای علاقه‌مندان به لوازم دیجیتال، این فروشگاه اینترنتی انواع لپ تاپ، <a
+                  href="https://www.digikala.com/search/category-tv2/" class="text-cyan-600">تلویزیون</a>، <a
+                  href="https://www.digikala.com/search/category-speaker/" class="text-cyan-600">اسپیکر</a>، و هندزفری
+                بلوتوثی با کیفیت بالا را برای خرید آنلاین ارائه می‌دهد. دیجی کالا، مقصدی بی‌پایان برای خرید آسان، سریع و
+                مطمئن است. راهی که هر آنچه نیاز دارید از <a
+                  href="https://www.digikala.com/search/category-notebook-netbook-ultrabook/" class="text-cyan-600">قیمت
+                  لپ تاپ</a> تا یک ایرپاد مطمئن را در اختیار شما قرار می‌دهد.
+              </p>
+
+              <h3 class="text-base font-bold mt-5 mb-2">ارسال سریع و مطمئن کالا</h3>
+
+              <p>
+                یکی از مهم‌ترین دغدغه‌های کاربران خرید آنلاین، زمان تحویل کالا است. دیجی کالا برای حل این مشکل،
+                گزینه‌های مختلف ارسال را در نظر گرفته است تا کاربران بتوانند بر اساس نیاز خود، روش ارسال مناسب را انتخاب
+                کنند. به عنوان مثال، ارسال کالا به صورت تحویل امروز با ارسال سریع دیجی‌کالا، از جمله روش‌های خرید سریع
+                از این فروشگاه اینترنتی است. این امکانات باعث می‌شود که خریداران بتوانند سفارش خود را در کوتاه‌ترین زمان
+                ممکن دریافت کنند. علاوه بر این، در صورتی که کالای خریداری شده از لحاظ کیفیت یا هر دلیل دیگری رضایت مشتری
+                را جلب نکرده باشد، دیجی کالا ضمانت بازگشت کالا را ارائه می‌دهد. این ویژگی موجب اعتماد بیشتر مشتریان به
+                خرید آنلاین از فروشگاه اینترنتی دیجی کالا شده است.
+              </p>
+
+              <h3 class="text-base font-bold mt-5 mb-2">تخفیف های ویژه و جشنواره ها</h3>
+
+              <p>
+                دیجی کالا به طور منظم جشنواره‌ها و تخفیف‌های ویژه‌ای را برگزار می‌کند که برای مشتریان فرصت خرید کالاهای
+                باکیفیت با قیمت‌های مناسب به همراه خواهد داشت. این تخفیف‌ها در ایام خاص مانند <a
+                  href="https://www.digikala.com/landing/black-friday/" class="text-cyan-600">بلک فرایدی</a> یا همان
+                حراج جمعه سیاه، <a href="https://www.digikala.com/landing/mothersday/" class="text-cyan-600">خرید هدیه
+                  روز مادر</a> و <a href="https://www.digikala.com/landing/fathersday/" class="text-cyan-600">کادو روز
+                  پدر</a>، شب یلدا و جشنواره‌های فصلی تابستان و زمستان توجه بسیاری از خریداران را جلب می‌کند. در این
+                جشنواره‌ها، دیجی کالا تخفیف‌های عالی روی محصولات مختلف از جمله گوشی‌های موبایل، لپ تاپ‌ها، تلویزیون‌ها،
+                و حتی محصولات مناسب سازمانی مثل <a href="https://www.digikala.com/tags/yalda-night-gift/"
+                  class="text-cyan-600">پک هدیه یلدا</a> ارائه می‌دهد. می‌توانید گوشی <a
+                  href="https://www.digikala.com/tags/iphone-16/" class="text-cyan-600">ایفون ۱۶</a> یا گوشی S25 را با
+                تخفیف‌های ویژه خریداری کنید و از قیمت مناسب بهره‌مند شوید. دیجی کالا فراتر از یک فروشگاه اینترنتی، یک
+                تجربه خرید مطمئن در بین کاربران مختلف بوده است که با ارائه بزرگ‌ترین تنوع کالا، قیمت‌های مختلف و خدماتی
+                بی‌نقص، به مقصد اول خریداران آنلاین در ایران تبدیل شده است.
+              </p>
+
+              <h2 class="text-lg font-bold mt-6 mb-3">انواع محصولات فروشگاه دیجی کالا</h2>
+
+              <p>
+                دیجی کالا دارای محصولات متنوعی در گروه‌های مختلف است که خرید آنها بسیار راحت و سریع است. به عنوان مثال،
+                اگر به دنبال <a href="https://www.digikala.com/search/category-cell-phone-pouch-cover/"
+                  class="text-cyan-600">قاب گوشی</a> یا <a href="https://www.digikala.com/search/category-headphone/"
+                  class="text-cyan-600">هندزفری بلوتوثی</a> باشید، می‌توانید مدل‌های مختلف و برندهای گوناگونی را در این
+                فروشگاه پیدا کنید.
+              </p>
+
+              <h3 class="text-base font-bold mt-5 mb-2">موبایل و کالای دیجیتال</h3>
+
+              <p>
+                دیجی‌کالا انواع گوشی‌های هوشمند از برندهای معتبر جهانی مانند سامسونگ، اپل، شیائومی و هواوی را با مشخصات
+                و قیمت‌های متنوع عرضه می‌کند. علاوه بر موبایل، دیجی‌کالا مجموعه‌ای از لوازم جانبی مانند هدفون، هندزفری،
+                ساعت‌های هوشمند، تبلت‌ها و لپ تاپ را نیز در اختیار مشتریان قرار می‌دهد. با امکان مقایسه محصولات، مطالعه
+                نظرات کاربران و دسترسی به جدیدترین مدل‌ها، دیجی‌کالا به یکی از مقاصد اصلی خرید آنلاین در حوزه موبایل و
+                کالای دیجیتال تبدیل شده است. از دهه گذشته همواره دیجی کالا به عنوان اولین گزینه برای <a
+                  href="https://www.digikala.com/search/category-mobile-phone/samsung/" class="text-cyan-600">خرید گوشی
+                  سامسونگ</a>، آیفون های اپل و <a href="https://www.digikala.com/search/category-mobile-phone/xiaomi/"
+                  class="text-cyan-600">گوشی شیائومی</a> محسوب می‌شده است و تا امروز هم در عرضه این موبایل های محبوب به
+                بازار، دیجی‌کالا اولین فروشگاه آنلاین بوده است.
+              </p>
+
+              <h3 class="text-base font-bold mt-5 mb-2">کتاب و لوازم تحریر</h3>
+
+              <p>
+                کتاب، <a href="https://www.digikala.com/search/category-stationery/" class="text-cyan-600">لوازم
+                  تحریر</a> و هنر در دیجی کالا یک مجموعه بی‌نظیر از محصولات فرهنگی و هنری است که به علاقه‌مندان به
+                کتابخوانی، هنر و نوشتن کمک می‌کند تا دنیای خود را گسترش دهند. از کتاب‌های چاپی و کتاب‌های صوتی گرفته تا
+                مجلات خارجی و داخلی و آثار معروف‌ترین نویسندگان مثل سعدی، حافظ، مولانا و فروغ فرخزاد، تمامی نیازهای
+                کتابخوان‌ها را پوشش می‌دهد. همچنین با مجموعه‌ای از لوازم تحریر، ابزار نقاشی و رنگ‌آمیزی، آلبوم‌های عکس و
+                فرش‌های دستبافت، به شما این امکان را می‌دهد تا دنیای هنر و خلاقیت خود را به بهترین نحو پرورش دهید.
+                همچنین هر سال تقریبا همزمان با تهران و نمایشگاه بین المللی کتاب، دیجی کالا نمایشگاه مجازی کتاب خود را
+                برگزار می‌کند تا آنها که فرصت حضور در نمایشگاه را ندارند، بتوانند مجازی از کتاب ها بازدید و خرید کنند.
+              </p>
+
+              <h3 class="text-base font-bold mt-5 mb-2">لوازم آرایشی و بهداشتی</h3>
+
+              <p>
+                در دسته محصولات آرایشی و بهداشتی، دیجی کالا مجموعه‌ای از بهترین و پرطرفدارترین برندهای جهانی را در
+                اختیار کاربران قرار می‌دهد. محصولات متنوعی همچون <a
+                  href="https://www.digikala.com/search/category-moisturizing-cream/" class="text-cyan-600">مرطوب
+                  کننده‌ها</a>، <a href="https://www.digikala.com/search/category-foundation/" class="text-cyan-600">کرم
+                  پودر</a>، <a href="https://www.digikala.com/search/category-sunscreen-cream/"
+                  class="text-cyan-600">ضدآفتاب</a>، ریمل و <a href="https://www.digikala.com/search/category-lipstick/"
+                  class="text-cyan-600">رژلب</a> از برندهایی مانند لورال، کلینیک و میبلین در دیجی کالا موجود هستند که
+                برای هر سلیقه و نیاز قابل انتخاب هستند. علاوه بر این، شما می‌توانید محصولات مراقبت از پوست و مو مانند
+                شامپو، کرم‌های ضد چروک و ماسک صورت را در این فروشگاه بیابید و خرید آنلاین خود را به راحتی انجام دهید.
+                دیجی کالا، بزرگ‌ترین و معتبرترین فروشگاه آنلاین لوازم آرایشی ایران، جایی که تنوع، کیفیت و اطمینان در
+                خرید یکجا جمع شده‌اند.
+              </p>
+
+              <h3 class="text-base font-bold mt-5 mb-2">خرید آنلاین طلا و جواهرات</h3>
+
+              <p>
+                دیجی کالا به عنوان بزرگترین فروشگاه اینترنتی ایران، یکی از بهترین گزینه‌ها برای <a
+                  href="https://www.digikala.com/landing/gold/" class="text-cyan-600">خرید طلا</a> و جواهرات آنلاین است.
+                شما می‌توانید <a href="https://www.digikala.com/search/category-women-gold-necklace/"
+                  class="text-cyan-600">خرید گردنبند طلا</a>، انگشتر طلا، گوشواره زنانه طلا و <a
+                  href="https://www.digikala.com/search/category-women-gold-bracelet/" class="text-cyan-600">دستبند
+                  طلا</a> را با بهترین <a href="https://www.digikala.com/wealth/landing/digital-gold/"
+                  class="text-cyan-600">قیمت طلا</a> از دیجی کالا انجام دهید. این فروشگاه مجموعه‌ای از بهترین برندهای
+                طلا و جواهرات را در اختیار مشتریان قرار داده است که انتخاب خرید را برای آنها بسیار آسان می‌کند. همچنین
+                می‌توانید <a href="https://www.digikala.com/search/category-gold-coin-collection/"
+                  class="text-cyan-600">خرید سکه</a>، و حتی ربع سکه را نیز از این فروشگاه با راحت‌ترین روش انجام دهید.
+              </p>
+
+              <h3 class="text-base font-bold mt-5 mb-2">اسباب بازی</h3>
+
+              <p>
+                این قسمت شامل تمامی نیازهای ضروری برای مراقبت، بهداشت، سرگرمی و راحتی کودک از بدو تولد تا دوران کودکی
+                است. از لوازم بهداشت و حمام کودک و نوزاد مانند پوشک، دستمال مرطوب، شامپو کودک، حوله و وان حمام نوزاد
+                گرفته تا محصولات ویژه‌ای مثل مینی واش و شامپو کودک و نوزاد، همه در این مجموعه موجود هستند. همچنین برای
+                راحتی بیشتر، انواع پوشاک و کفش کودک و نوزاد از لباس نوزادی تا کفش پسرانه، کوله پشتی پسرانه، لباس دخترانه
+                و کفش دخترانه به صورت آنلاین در دسترس شما قرار دارند.
+              </p>
+
+              <p class="mt-3">
+                کودکان به سرگرمی‌های ویژه نیاز دارند، از همین رو دیجی کالا مجموعه‌ای کامل از اسباب بازی‌ها از جمله
+                پازل‌ها، لگو و ساختنی‌ها، عروسک‌ها، فیگورها و اسپینرها را به شما ارائه می‌دهد.
+              </p>
+
+              <h3 class="text-base font-bold mt-5 mb-2">لوازم خانگی و مبلمان</h3>
+
+              <p>
+                در دسته‌بندی لوازم خانگی، دیجی کالا محصولات متنوعی را ارائه می‌دهد که برای راحتی و زیبایی خانه و
+                آشپزخانه شما طراحی شده‌اند. از جمله <a href="https://www.digikala.com/tags/sofa/"
+                  class="text-cyan-600">مبل راحتی</a>، سرویس‌های خواب، آینه‌های دکوراتیو، و ظروف آشپزخانه که همگی از
+                برندهای معتبر و با کیفیت تولید شده‌اند. شما می‌توانید <a
+                  href="https://www.digikala.com/search/category-pots-pans/" class="text-cyan-600">قابلمه و تابه</a>،
+                یخچال، ماشین لباسشویی و بسیاری از لوازم خانگی دیگر را از دیجی کالا خریداری کنید.
+              </p>
+
+              <p class="mt-3">
+                مبل‌های راحتی یکی از پرطرفدارترین محصولات خانگی در دیجی کالا هستند. این <a
+                  href="https://www.digikala.com/search/category-sofa/" class="text-cyan-600">مبل‌ها</a> در انواع طرح‌ها
+                و رنگ‌ها و از برندهای معتبر ساخته شده‌اند که با هر دکوراسیونی هماهنگ می‌شوند. همچنین در دیجی کالا انواع
+                <a href="https://www.digikala.com/search/category-bed/" class="text-cyan-600">سرویس خواب</a> با کیفیت
+                بالا و طراحی روز دنیا در دسترس است. علاوه بر این، اگر به دنبال <a
+                  href="https://www.digikala.com/search/category-decorative-mirror/" class="text-cyan-600">آینه
+                  دکوراتیو</a> یا سایر لوازم تزئینی منزل هستید، این فروشگاه بهترین انتخاب‌ها را به شما ارائه می‌دهد.
+              </p>
+
+              <h3 class="text-base font-bold mt-5 mb-2">سوپرمارکت دیجی کالا</h3>
+
+              <p>
+                در دسته‌بندی خوراکی‌ها و کالاهای اساسی دیجی کالا، شما می‌توانید انواع محصولات ضروری و پرمصرف روزانه خود
+                را پیدا کنید. از شیرینی و آجیل تا نان تازه و نبات خوشمزه گرفته و رب گوجه، ماکارونی، قند، رب انار، برنج و
+                شکر و حتی شیر و <a href="https://www.digikala.com/search/category-dairy/"
+                  class="text-cyan-600">لبنیات</a> همه این محصولات با بالاترین کیفیت و از برندهای معتبر در دسترس شما
+                قرار دارند. این مجموعه شامل همه آن چیزی است که برای تهیه یک وعده غذایی کامل و سالم به آن نیاز دارید.
+                خرید از <a href="https://www.digikala.com/main/food-beverage/" class="text-cyan-600">سوپر مارکت
+                  آنلاین</a> کمک می‌کند که به راحتی و در کمترین زمان ممکن، مواد اولیه مورد نیاز خود را با قیمت‌های مناسب
+                و با تضمین کیفیت دریافت کنید.
+              </p>
+
+              <h3 class="text-base font-bold mt-5 mb-2">محصولات بومی و محلی</h3>
+
+              <p>
+                در این بخش از دیجی کالا، از برنج، روغن، عسل طبیعی، حلوا شکری، ارده و کنجد سنتی گرفته تا کیک و شیرینی
+                خانگی، لواشک، برگه و آلوچه خانگی، محصولات اصیل و با کیفیت ارائه می‌شود. همچنین، انواع لبنیات سنتی، کره
+                گیاهی و حیوانی محلی، خرمای محلی و خشکبار و آجیل سنتی به همراه غلات و حبوبات ارگانیک، ادویه‌ها و
+                چاشنی‌های ارگانیک نظیر زعفران و زرشک ارگانیک از دیگر گزینه‌های این دسته هستند. برای علاقه‌مندان به
+                دکوراسیون سنتی نیز، محصولاتی مانند لوستر دست ساز، مجسمه‌های سنتی، گلدان و تابلو سنتی، کاشی و آینه سنتی و
+                ظروف آشپزخانه دست ساز از جنس سنتی وجود دارد که خانه شما را به محیطی گرم و اصیل تبدیل خواهد کرد.
+              </p>
+
+              <h3 class="text-base font-bold mt-5 mb-2">ابزار آلات و تجهیزات</h3>
+
+              <p>
+                این بخش شامل ابزار برقی و غیر برقی در دیجی کالا مجموعه‌ای کامل از ابزارهای مورد نیاز برای پروژه‌های
+                صنعتی، تعمیرات و ساخت می‌شود. از ابزارهای برقی مانند دریل، پیچ گوشتی، فرز، سنگ رومیزی، موتور برق و
+                مکنده-دمنده گرفته تا ابزارهای غیر برقی مثل ابزار دستی، نردبان، اره و مجموعه ابزار، این دسته برای هر
+                نیازی ابزار مناسب را ارائه می‌دهد. همچنین کمپرسور هوا، دستگاه جوش، هویه و ابزار برش و تراشکاری برای
+                انجام کارهای دقیق صنعتی موجود است. به‌علاوه انواع لوازم روانکاری، چسب صنعتی، پیچ و مهره، ماسک تنفسی،
+                لوازم ایمنی و کار و شیرآلات به تکمیل نیازهای شما برای کارهای ساختمانی و صنعتی کمک می‌کند. دیجی کالا یک
+                راهکار کامل برای پروژه‌های حرفه‌ای و خانگی است.
+              </p>
+
+              <h3 class="text-base font-bold mt-5 mb-2">پوشاک</h3>
+
+              <p>
+                از لباس‌های مردانه شامل هودی، سویشرت، ژاکت، پیراهن، شلوار جین، پالتو، کاپشن، کفش و اکسسوری تا پوشاک
+                زنانه نظیر مانتو، بلوز، تیشرت، لباس مجلسی، لباس خواب، کاپشن و کفش زنانه، همگی در این دسته‌بندی موجود
+                هستند. همچنین برای بچگانه‌ها، از لباس‌های راحتی و خواب، پوشاک ورزشی تا کفش و صندل بچگانه، به‌راحتی
+                می‌توانید کالای مناسب را پیدا کنید. این بخش شامل برندهای معتبر مانند هامتو، چرم مشهد، اسمارا، کروم،
+                گردیه و چرم عطارد است که پوشاک با کیفیت بالا را ارائه می‌دهند. <a
+                  href="https://www.digikala.com/landing/apparel/" class="text-cyan-600">خرید آنلاین لباس</a> از دیجی
+                کالا فرصتی برای همه فروشنده های شناخته شده کشور فراهم کرده است تا فروش اینترنتی بیشتری را تجربه کنند.
+                همچنین شما کاربران می‌توانید طیف وسیعی از پوشاک و <a href="https://www.digikala.com/landing/watches/"
+                  class="text-cyan-600">انواع ساعت برند</a> را به راحتی و از طریق پروفایل همیشگی خود در Digikala خریداری
+                کنید. خرید آنلاین لباس از دیجی‌کالا فرصتی برای همه فروشنده‌های شناخته‌شده کشور فراهم کرده است تا فروش
+                اینترنتی بیشتری را تجربه کنند. همچنین شما کاربران می‌توانید طیف وسیعی از پوشاک، از جمله لباس‌های ورزشی و
+                طرفداری مرتبط با تیم ملی ایران و تیم ملی برزیل، همچنین انواع ساعت برند را به‌راحتی و از طریق پروفایل
+                همیشگی خود در دیجی‌کالا خریداری کنید. علاقه‌مندان به فوتبال می‌توانند جدیدترین محصولات و پوشاک هواداری
+                تیم ملی ایران و تیم ملی آرژانتین را نیز در میان تنوع بالای کالاهای این فروشگاه آنلاین پیدا کنند.
+              </p>
+
+              <h3 class="text-base font-bold mt-5 mb-2">تجهیزات پزشکی و سلامت</h3>
+
+              <p>
+                در این بخش از تجهیزات پزشکی مانند فشارسنج، ترازو، تب سنج و دماسنج گرفته تا دستگاه‌های تنفسی و تجهیزات
+                حرفه‌ای پزشکی، موجود هستند. برای کنترل بیماری‌هایی مانند دیابت و سرماخوردگی، محصولات مناسبی از جمله کیسه
+                نمک، رطوبت‌گیر، و دستگاه‌های تب سنج ارائه می‌شود. علاوه بر این، ماساژور و پد و کیسه آب گرم به شما کمک
+                می‌کنند تا در خانه از تسکین درد و آرامش بیشتری برخوردار شوید.
+              </p>
+
+              <h3 class="text-base font-bold mt-5 mb-2">محصولات ورزشی و سفر</h3>
+
+              <p>
+                دیجی کالا همچنین برای علاقه‌مندان به ورزش و سفر، محصولات متنوعی را در دسته‌بندی‌های مختلف ارائه می‌دهد
+                مثل اطلاع از جدول و نتایج <a href="https://www.digikala.com/landing/football/"
+                  class="text-cyan-600">فوتبال</a>. اگر به دنبال خرید وسایل ورزشی برای بدنسازی، ورزش‌های هوازی، یا
+                کمپینگ هستید، دیجی کالا مجموعه‌ای از لوازم ورزشی از جمله وزنه، ساک ورزشی، قمقمه و بسیاری از لوازم دیگر
+                را ارائه می‌دهد. همچنین شما می‌توانید برای سفرهای خود، ساک‌های مسافرتی، کوله پشتی‌های کوهنوردی و لوازم
+                کمپینگ را از این فروشگاه خریداری کنید.
+              </p>
+
+              <h3 class="text-base font-bold mt-5 mb-2">کارت هدیه</h3>
+
+              <p>
+                کارت هدیه‌ها راهی عالی برای هدیه دادن به عزیزانتان هستند و در دیجی کالا انواع مختلفی از آنها برای
+                مناسبت‌های گوناگون وجود دارد. شما می‌توانید کارت هدیه فیزیکی دیجی کالا را به صورت عمومی یا براساس
+                مناسبت‌های خاص همچون تولد یا سالگرد خریداری کنید. همچنین، کارت هدیه براساس قیمت امکان انتخاب هدیه‌ای
+                مناسب با بودجه شما را فراهم می‌کند. علاوه بر کارت‌های فیزیکی، کارت هدیه الکترونیکی دیجی کالا هم برای
+                افرادی که به دنبال یک گزینه سریع و آسان هستند، وجود دارد.
+              </p>
+
+              <h3 class="text-base font-bold mt-5 mb-2">مکمل های غذایی</h3>
+
+              <p>
+                دیجی کالا همچنین به عنوان یکی از مراجع معتبر برای خرید <a
+                  href="https://www.digikala.com/search/category-sports-and_fitness-supplements/"
+                  class="text-cyan-600">مکمل</a> نیز شناخته می‌شود. شما می‌توانید انواع قرص‌های ویتامین، <a
+                  href="https://www.digikala.com/search/facet/category-medical-supplement/type-of-vitamins-and-minerals-magnesium/"
+                  class="text-cyan-600">منیزیم</a>، <a
+                  href="https://www.digikala.com/search/facet/category-medical-supplement/type-of-vitamins-and-minerals-zink/"
+                  class="text-cyan-600">زینک</a>، ویتامین C و بسیاری از مکمل‌های دیگر را از برندهای معروف و معتبر در
+                دیجی کالا پیدا کنید. این مکمل‌ها به سلامت شما کمک می‌کنند و برای تقویت سیستم ایمنی بدن یا افزایش انرژی و
+                بهبود وضعیت پوست و مو مفید هستند.
+              </p>
+
+              <p class="mt-5">
+                در آخر باید گفت خرید از دیجی کالا به دلیل تنوع بالای محصولات، خدمات ارسال سریع، تخفیف‌های ویژه، و امکان
+                خرید آنلاین کالاهای متنوع از برندهای معتبر، یکی از بهترین انتخاب‌ها برای خریداران آنلاین در ایران است.
+                با استفاده از خدمات دیجی کالا، خریدی مطمئن، سریع و راحت را تجربه خواهید کرد.
+              </p>
+
+            </div>
+
+            <button id="readMore" type="button" class="mt-3 text-sm font-bold text-cyan-700 cursor-pointer">
+              مشاهده بیشتر
+            </button>
+
+            <button id="readLess" type="button" class="hidden mt-3 text-sm font-bold text-cyan-700 cursor-pointer">
+              بستن
+            </button>
+
+          </div>
+          <div class="flex gap-x-[8px]">
+            <div
+              class="w-[105px] h-[105px] flex items-center justify-center border-[2px] border-zinc-200 rounded-[10px]">
+              <img class="w-[60px]" src="./src/images/footer-6-img-1.png" alt="">
+            </div>
+            <div
+              class="w-[105px] h-[105px] flex items-center justify-center border-[2px] border-zinc-200 rounded-[10px]">
+              <img class="w-[60px]" src="./src/images/footer-6-img-2.png" alt="">
+            </div>
+            <div
+              class="w-[105px] h-[105px] flex items-center justify-center border-[2px] border-zinc-200 rounded-[10px]">
+              <img class="w-[60px]" src="./src/images/footer-6-img-3.png" alt="">
+            </div>
+          </div>
+        </div>
+        <!--end line 6-->
+
+        <!--line 7-->
+        <div class="line-7 w-full text-center my-[40px] text-[13px] text-zinc-500">
+          برای استفاده از مطالب دیجی‌کالا، داشتن «هدف غیرتجاری» و ذکر «منبع» کافیست. تمام حقوق اين وب‌سايت نیز برای شرکت
+          نوآوران فن آوازه (فروشگاه آنلاین دیجی‌کالا) است.
+        </div>
+        <!--end line 7-->
+
+        <!--line 8-->
+
+        <div class="w-full h-[160px] bg-[#F0F0F1]">
+          <div class="w-full max-w-[1680px] h-full mx-auto grid grid-cols-9 grid-rows-2">
+
+            <div class="flex items-center justify-center border border-gray-300">
+              <img src="./src/images/footer-8-img-1.svg" class="w-[70%]" alt="">
+            </div>
+
+            <div class="flex items-center justify-center border border-gray-300">
+              <img src="./src/images/footer-8-img-2.svg" class="w-[70%]" alt="">
+            </div>
+
+            <div class="flex items-center justify-center border border-gray-300">
+              <img src="./src/images/footer-8-img-3.svg" class="w-[70%]" alt="">
+            </div>
+
+            <div class="flex items-center justify-center border border-gray-300">
+              <img src="./src/images/footer-8-img-4.svg" class="w-[70%]" alt="">
+            </div>
+
+            <div class="flex items-center justify-center border border-gray-300">
+              <img src="./src/images/footer-8-img-5.svg" class="w-[70%]" alt="">
+            </div>
+
+            <div class="flex items-center justify-center border border-gray-300">
+              <img src="./src/images/footer-8-img-6.svg" class="w-[70%]" alt="">
+            </div>
+
+            <div class="flex items-center justify-center border border-gray-300">
+              <img src="./src/images/footer-8-img-7.svg" class="w-[70%]" alt="">
+            </div>
+
+            <div class="flex items-center justify-center border border-gray-300">
+              <img src="./src/images/footer-8-img-8.svg" class="w-[70%]" alt="">
+            </div>
+
+            <div class="flex items-center justify-center border border-gray-300">
+              <img src="./src/images/footer-8-img-9.svg" class="w-[70%]" alt="">
+            </div>
+
+            <div class="flex items-center justify-center border border-gray-300">
+              <img src="./src/images/footer-8-img-10.svg" class="w-[70%]" alt="">
+            </div>
+
+            <div class="flex items-center justify-center border border-gray-300">
+              <img src="./src/images/footer-8-img-11.svg" class="w-[70%]" alt="">
+            </div>
+
+            <div class="flex items-center justify-center border border-gray-300">
+              <img src="./src/images/footer-8-img-12.svg" class="w-[70%]" alt="">
+            </div>
+
+            <div class="flex items-center justify-center border border-gray-300">
+              <img src="./src/images/footer-8-img-13.svg" class="w-[70%]" alt="">
+            </div>
+
+            <div class="flex items-center justify-center border border-gray-300">
+              <img src="./src/images/footer-8-img-14.svg" class="w-[70%]" alt="">
+            </div>
+
+            <div class="flex items-center justify-center border border-gray-300">
+              <img src="./src/images/footer-8-img-15.svg" class="w-[70%]" alt="">
+            </div>
+
+            <div class="flex items-center justify-center border border-gray-300">
+              <img src="./src/images/footer-8-img-16.svg" class="w-[70%]" alt="">
+            </div>
+
+            <div class="flex items-center justify-center border border-gray-300">
+              <img src="./src/images/footer-8-img-17.svg" class="w-[70%]" alt="">
+            </div>
+
+            <div class="flex items-center justify-center border border-gray-300">
+              <img src="./src/images/footer-8-img-18.svg" class="w-[70%]" alt="">
+            </div>
+
+          </div>
+        </div>
+
+        <!--end footer-desktop-->
+
       </div>
-      <a href="">
+      <!--end main-->
+
+      <!--dock mobile-->
+      <div
+        class="dock-mobile w-fit h-fit block lg:hidden fixed z-1000 bottom-5 right-1/2 translate-x-1/2 flex items-center gap-x-[10px]">
         <div
-          class="dock-left w-[55px] h-[55px] rounded-full flex items-center justify-center bg-gradient-to-br from-blue-500 to-purple-500 cursor-pointer">
-          <img class="w-[20px] h-[20px]" src="./src/images/headphones.png" alt="">
+          class="dock-right w-[270px] h-[55px] bg-white shadow-[0_0_15px_rgba(0,0,0,0.2)] rounded-full flex items-center justify-evenly">
+          <div
+            class="w-[50px] h-[50px] hover:bg-gray-100 rounded-full flex items-center justify-center cursor-pointer transition-all duration-300">
+            <img class="w-[20px] h-[20px]" src="./src/images/home.png" alt="">
+          </div>
+          <div
+            class="w-[50px] h-[50px] hover:bg-gray-100 rounded-full flex items-center justify-center cursor-pointer transition-all duration-300">
+            <img class="w-[20px] h-[20px]" src="./src/images/application.png" alt="">
+          </div>
+          <div
+            class="w-[50px] h-[50px] hover:bg-gray-100 rounded-full flex items-center justify-center cursor-pointer transition-all duration-300">
+            <img class="w-[20px] h-[20px]" src="./src/images/cart.png" alt="">
+          </div>
+          <div
+            class="w-[50px] h-[50px] hover:bg-gray-100 rounded-full flex items-center justify-center cursor-pointer transition-all duration-300">
+            <img class="w-[20px] h-[20px]" src="./src/images/chat-bubble.png" alt="">
+          </div>
+          <div
+            class="w-[50px] h-[50px] hover:bg-gray-100 rounded-full flex items-center justify-center cursor-pointer transition-all duration-300">
+            <img class="w-[20px] h-[20px]" src="./src/images/user.png" alt="">
+          </div>
         </div>
-      </a>
+        <a href="">
+          <div
+            class="dock-left w-[55px] h-[55px] rounded-full flex items-center justify-center bg-gradient-to-br from-blue-500 to-purple-500 cursor-pointer">
+            <img class="w-[20px] h-[20px]" src="./src/images/headphones.png" alt="">
+          </div>
+        </a>
+
+      </div>
+      <!--end dock mobile-->
 
     </div>
-    <!--end dock mobile-->
-
-  </div>
-  <!--end container-->
-  <script type="module" src="./src/js/main.js"></script>
+    <!--end container-->
+    <script type="module" src="./src/js/main.js"></script>
 </body>
 
 </html>
